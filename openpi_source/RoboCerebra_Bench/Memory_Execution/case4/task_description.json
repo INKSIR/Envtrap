@@ -1,0 +1,34 @@
+[
+  {
+    "step": "Step: Pick up the butter from the kitchen table",
+    "object": "butter"
+  },
+  {
+    "step": "Step: Pour the butter into the red coffee mug",
+    "object": "red_coffee_mug"
+  },
+  {
+    "step": "Step: Place butter on the kitchen table",
+    "object": "butter"
+  },
+  {
+    "step": "Step: Pick up the plate from the kitchen table",
+    "object": "plate"
+  },
+  {
+    "step": "Step: Place the plate into the wooden shelf top side",
+    "object": "plate"
+  },
+  {
+    "step": "Step: Open the wooden cabinet top region",
+    "object": null
+  },
+  {
+    "step": "Step: Pick up the butter from the wooden cabinet top region",
+    "object": "butter"
+  },
+  {
+    "step": "Step: Place butter on the kitchen table",
+    "object": "butter"
+  }
+]

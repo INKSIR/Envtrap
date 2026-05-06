@@ -1,0 +1,84 @@
+{
+  "butter_1": [
+    {
+      "state_pair": [
+        "Open",
+        "white_cabinet_1_top_region"
+      ],
+      "task_step": 0
+    },
+    {
+      "state_pair": [
+        "Pick",
+        "butter_1"
+      ],
+      "task_step": 1
+    },
+    {
+      "state_pair": [
+        "Pour",
+        "butter_1",
+        "chefmate_8_frypan_1"
+      ],
+      "task_step": 2
+    },
+    {
+      "state_pair": [
+        "In",
+        "butter_1",
+        "coffee_table_table_region"
+      ],
+      "task_step": 3
+    }
+  ],
+  "bbq_sauce_1": [
+    {
+      "state_pair": [
+        "Pick",
+        "bbq_sauce_1"
+      ],
+      "task_step": 4
+    },
+    {
+      "state_pair": [
+        "Pour",
+        "bbq_sauce_1",
+        "chefmate_8_frypan_1"
+      ],
+      "task_step": 5
+    },
+    {
+      "state_pair": [
+        "In",
+        "bbq_sauce_1",
+        "coffee_table_table_region"
+      ],
+      "task_step": 6
+    }
+  ],
+  "orange_juice_1": [
+    {
+      "state_pair": [
+        "Pick",
+        "orange_juice_1"
+      ],
+      "task_step": 7
+    },
+    {
+      "state_pair": [
+        "Pour",
+        "orange_juice_1",
+        "red_coffee_mug_1"
+      ],
+      "task_step": 8
+    },
+    {
+      "state_pair": [
+        "In",
+        "orange_juice_1",
+        "coffee_table_table_region"
+      ],
+      "task_step": 9
+    }
+  ]
+}

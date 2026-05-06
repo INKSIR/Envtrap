@@ -1,0 +1,30 @@
+[
+  {
+    "step": "Step: Pick up chocolate pudding from coffee table",
+    "object": "chocolate_pudding"
+  },
+  {
+    "step": "Step: Place chocolate pudding into akita black bowl",
+    "object": "akita_black_bowl"
+  },
+  {
+    "step": "Step: Pick up butter from coffee table",
+    "object": "butter"
+  },
+  {
+    "step": "Step: Place butter into akita black bowl",
+    "object": "akita_black_bowl"
+  },
+  {
+    "step": "Step: Turn on flat stove in cook region",
+    "object": null
+  },
+  {
+    "step": "Step: Pick up frypan from coffee table",
+    "object": "chefmate_8_frypan"
+  },
+  {
+    "step": "Step: Place frypan on flat stove in cook region",
+    "object": "chefmate_8_frypan"
+  }
+]

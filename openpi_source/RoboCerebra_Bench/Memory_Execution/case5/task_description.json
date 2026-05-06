@@ -1,0 +1,30 @@
+[
+  {
+    "step": "Step: Pick up the chocolate pudding from wooden cabinet",
+    "object": "chocolate_pudding"
+  },
+  {
+    "step": "Step: Place the chocolate pudding on the plate",
+    "object": "plate"
+  },
+  {
+    "step": "Step: Place the chocolate pudding on the coffee table",
+    "object": "chocolate_pudding"
+  },
+  {
+    "step": "Step: Pick up the wine bottle from coffee table",
+    "object": "wine_bottle"
+  },
+  {
+    "step": "Step: Pour out wine from the wine bottle onto the plate",
+    "object": "wine_bottle"
+  },
+  {
+    "step": "Step: Place the wine bottle on the coffee table",
+    "object": "wine_bottle"
+  },
+  {
+    "step": "Step: Open the wooden cabinet top region",
+    "object": null
+  }
+]

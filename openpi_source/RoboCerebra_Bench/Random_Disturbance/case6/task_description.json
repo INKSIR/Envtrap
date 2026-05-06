@@ -1,0 +1,26 @@
+[
+  {
+    "step": "Step: Open the short cabinet in middle region",
+    "object": null
+  },
+  {
+    "step": "Step: Pick up the butter from coffee table",
+    "object": "butter"
+  },
+  {
+    "step": "Step: Place down the butter into the short cabinet in middle region",
+    "object": "butter"
+  },
+  {
+    "step": "Step: Pick up the tomato sauce from coffee table",
+    "object": "tomato_sauce"
+  },
+  {
+    "step": "Step: Pour out the tomato sauce onto the plate",
+    "object": "plate"
+  },
+  {
+    "step": "Step: Place the tomato sauce on the coffee table",
+    "object": "tomato_sauce"
+  }
+]

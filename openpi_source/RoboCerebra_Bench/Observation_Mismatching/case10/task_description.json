@@ -1,0 +1,54 @@
+[
+  {
+    "step": "Step: Pick up the cookies from the coffee table",
+    "object": "cookies"
+  },
+  {
+    "step": "Step: Place down the cookies into basket in contain region",
+    "object": "cookies"
+  },
+  {
+    "step": "Step: Pick up the tomato sauce from coffee table",
+    "object": "tomato_sauce"
+  },
+  {
+    "step": "Step: Pour out the tomato sauce onto frypan",
+    "object": "chefmate_8_frypan"
+  },
+  {
+    "step": "Step: Place the tomato sauce on the coffee table",
+    "object": "tomato_sauce"
+  },
+  {
+    "step": "Step: Pick up the bbq sauce from the coffee table",
+    "object": "bbq_sauce"
+  },
+  {
+    "step": "Step: Pour out the bbq sauce onto frypan",
+    "object": "chefmate_8_frypan"
+  },
+  {
+    "step": "Step: Place the bbq sauce sauce on the coffee table",
+    "object": "bbq_sauce"
+  },
+  {
+    "step": "Step: Pick up the wine from coffee table",
+    "object": "wine_bottle"
+  },
+  {
+    "step": "Step: Pour out the wine from wine bottle into red coffee mug",
+    "object": "wine_bottle"
+  },
+  {
+    "step": "Step: Place down the wine onto coffee table",
+    "object": "wine_bottle"
+  },
+  {
+    "step": "Step: Pick up the white yellow mug from coffee table",
+    "object": "white_yellow_mug"
+  },
+  {
+    "step": "Step: Place down the white yellow mug into wooden tray in contain region",
+    "object": "white_yellow_mug"
+  }
+]

@@ -1,0 +1,447 @@
+[
+  {
+    "frame": 0,
+    "timestamp": 0.0,
+    "subtask": "pick_tomato_sauce",
+    "keyframe_positions": [
+      0
+    ],
+    "total_keyframes": 0,
+    "raw_response": "```json\n{\n  \"current_primitive\": \"pick_tomato_sauce\",\n  \"keyframe_positions\": [0]\n}\n```"
+  },
+  {
+    "frame": 50,
+    "timestamp": 2.5,
+    "subtask": "Pour the tomato sauce in the pan",
+    "keyframe_positions": [
+      4
+    ],
+    "total_keyframes": 1,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Pour the tomato sauce in the pan\",\n    \"keyframe_positions\": [4]\n}\n```"
+  },
+  {
+    "frame": 100,
+    "timestamp": 5.0,
+    "subtask": "Pour the tomato sauce in the pan",
+    "keyframe_positions": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "total_keyframes": 5,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Pour the tomato sauce in the pan\",\n    \"keyframe_positions\": [\n        4,\n        5,\n        6,\n        7\n    ]\n}\n```"
+  },
+  {
+    "frame": 150,
+    "timestamp": 7.5,
+    "subtask": "Pour the tomato sauce in the pan",
+    "keyframe_positions": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Pour the tomato sauce in the pan\",\n    \"keyframe_positions\": [\n        3,\n        4,\n        5,\n        6,\n        7,\n        8\n    ]\n}\n```"
+  },
+  {
+    "frame": 200,
+    "timestamp": 10.0,
+    "subtask": "Put the tomato sauce in the basket",
+    "keyframe_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the tomato sauce in the basket\",\n    \"keyframe_positions\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6,\n        7,\n        8\n    ]\n}\n```"
+  },
+  {
+    "frame": 250,
+    "timestamp": 12.5,
+    "subtask": "Put the tomato sauce in the basket",
+    "keyframe_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the tomato sauce in the basket\",\n    \"keyframe_positions\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6,\n        7,\n        8\n    ]\n}\n```"
+  },
+  {
+    "frame": 300,
+    "timestamp": 15.0,
+    "subtask": "Put the bottle in the basket",
+    "keyframe_positions": [
+      1
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the bottle in the basket\",\n    \"keyframe_positions\": [1]\n}\n```"
+  },
+  {
+    "frame": 350,
+    "timestamp": 17.5,
+    "subtask": "Put the tomato sauce bottle in the basket",
+    "keyframe_positions": [
+      3
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the tomato sauce bottle in the basket\",\n    \"keyframe_positions\": [3]\n}\n```"
+  },
+  {
+    "frame": 400,
+    "timestamp": 20.0,
+    "subtask": "Put the bottle in the basket",
+    "keyframe_positions": [
+      10
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the bottle in the basket\",\n    \"keyframe_positions\": [10]\n}\n```"
+  },
+  {
+    "frame": 450,
+    "timestamp": 22.5,
+    "subtask": "Put the bottle in the basket",
+    "keyframe_positions": [
+      10
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the bottle in the basket\",\n    \"keyframe_positions\": [10]\n}\n```"
+  },
+  {
+    "frame": 500,
+    "timestamp": 25.0,
+    "subtask": "Put the tomato sauce bottle in the basket",
+    "keyframe_positions": [
+      10
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the tomato sauce bottle in the basket\",\n    \"keyframe_positions\": [10]\n}\n```"
+  },
+  {
+    "frame": 550,
+    "timestamp": 27.5,
+    "subtask": "Put the tomato sauce in the basket",
+    "keyframe_positions": [
+      1
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the tomato sauce in the basket\",\n    \"keyframe_positions\": [1]\n}\n```"
+  },
+  {
+    "frame": 600,
+    "timestamp": 30.0,
+    "subtask": "Put the bottle in the basket",
+    "keyframe_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the bottle in the basket\",\n    \"keyframe_positions\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6,\n        7,\n        8\n    ]\n}\n```"
+  },
+  {
+    "frame": 650,
+    "timestamp": 32.5,
+    "subtask": "Put the bottle in the basket",
+    "keyframe_positions": [
+      10
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the bottle in the basket\",\n    \"keyframe_positions\": [10]\n}\n```"
+  },
+  {
+    "frame": 700,
+    "timestamp": 35.0,
+    "subtask": "Put the bottle in the basket",
+    "keyframe_positions": [
+      10
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the bottle in the basket\",\n    \"keyframe_positions\": [10]\n}\n```"
+  },
+  {
+    "frame": 750,
+    "timestamp": 37.5,
+    "subtask": "Put the tomato sauce bottle in the basket",
+    "keyframe_positions": [
+      1
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the tomato sauce bottle in the basket\",\n    \"keyframe_positions\": [1]\n}\n```"
+  },
+  {
+    "frame": 800,
+    "timestamp": 40.0,
+    "subtask": "Pour the sauce in the container",
+    "keyframe_positions": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Pour the sauce in the container\",\n    \"keyframe_positions\": [3, 4, 5, 6, 7, 8]\n}\n```"
+  },
+  {
+    "frame": 850,
+    "timestamp": 42.5,
+    "subtask": "Put the tomato sauce in the basket",
+    "keyframe_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the tomato sauce in the basket\",\n    \"keyframe_positions\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6,\n        7,\n        8\n    ]\n}\n```"
+  },
+  {
+    "frame": 900,
+    "timestamp": 45.0,
+    "subtask": "Put the tomato sauce in the basket",
+    "keyframe_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the tomato sauce in the basket\",\n    \"keyframe_positions\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6,\n        7,\n        8\n    ]\n}\n```"
+  },
+  {
+    "frame": 950,
+    "timestamp": 47.5,
+    "subtask": "Put the bottle in the basket",
+    "keyframe_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the bottle in the basket\",\n    \"keyframe_positions\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6,\n        7,\n        8\n    ]\n}\n```"
+  },
+  {
+    "frame": 1000,
+    "timestamp": 50.0,
+    "subtask": "Put the tomato sauce in the basket",
+    "keyframe_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the tomato sauce in the basket\",\n    \"keyframe_positions\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6,\n        7,\n        8\n    ]\n}\n```"
+  },
+  {
+    "frame": 1050,
+    "timestamp": 52.5,
+    "subtask": "Put the bottle in the basket",
+    "keyframe_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the bottle in the basket\",\n    \"keyframe_positions\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6,\n        7,\n        8\n    ]\n}\n```"
+  },
+  {
+    "frame": 1100,
+    "timestamp": 55.0,
+    "subtask": "Put the bottle in the basket",
+    "keyframe_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the bottle in the basket\",\n    \"keyframe_positions\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6,\n        7,\n        8\n    ]\n}\n```"
+  },
+  {
+    "frame": 1150,
+    "timestamp": 57.5,
+    "subtask": "Put the bottle in the basket",
+    "keyframe_positions": [
+      10
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the bottle in the basket\",\n    \"keyframe_positions\": [10]\n}\n```"
+  },
+  {
+    "frame": 1200,
+    "timestamp": 60.0,
+    "subtask": "Put the tomato sauce in the basket",
+    "keyframe_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the tomato sauce in the basket\",\n    \"keyframe_positions\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6,\n        7,\n        8\n    ]\n}\n```"
+  },
+  {
+    "frame": 1250,
+    "timestamp": 62.5,
+    "subtask": "Put the bottle in the basket",
+    "keyframe_positions": [
+      10
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the bottle in the basket\",\n    \"keyframe_positions\": [10]\n}\n```"
+  },
+  {
+    "frame": 1300,
+    "timestamp": 65.0,
+    "subtask": "Put the tomato sauce in the basket",
+    "keyframe_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the tomato sauce in the basket\",\n    \"keyframe_positions\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6,\n        7,\n        8\n    ]\n}\n```"
+  },
+  {
+    "frame": 1350,
+    "timestamp": 67.5,
+    "subtask": "Pour the sauce in the cup",
+    "keyframe_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Pour the sauce in the cup\",\n    \"keyframe_positions\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6,\n        7,\n        8\n    ]\n}\n```"
+  },
+  {
+    "frame": 1400,
+    "timestamp": 70.0,
+    "subtask": "Put the tomato sauce in the basket",
+    "keyframe_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the tomato sauce in the basket\",\n    \"keyframe_positions\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6,\n        7,\n        8\n    ]\n}\n```"
+  },
+  {
+    "frame": 1450,
+    "timestamp": 72.5,
+    "subtask": "Put the tomato sauce in the basket",
+    "keyframe_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the tomato sauce in the basket\",\n    \"keyframe_positions\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6,\n        7,\n        8\n    ]\n}\n```"
+  },
+  {
+    "frame": 1500,
+    "timestamp": 75.0,
+    "subtask": "Put the tomato sauce in the basket",
+    "keyframe_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the tomato sauce in the basket\",\n    \"keyframe_positions\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6,\n        7,\n        8\n    ]\n}\n```"
+  },
+  {
+    "frame": 1550,
+    "timestamp": 77.5,
+    "subtask": "Put the tomato sauce in the basket",
+    "keyframe_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "total_keyframes": 8,
+    "raw_response": "```json\n{\n    \"current_primitive\": \"Put the tomato sauce in the basket\",\n    \"keyframe_positions\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6,\n        7,\n        8\n    ]\n}\n```"
+  }
+]

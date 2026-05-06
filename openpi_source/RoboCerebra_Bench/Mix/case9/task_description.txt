@@ -1,0 +1,31 @@
+Task: After placing the butter and mug on the rack, pour in the milk, and check the wooden cabinet top region for any previously handled objects, placing them on the table if found.
+Step: Pick up the butter from coffee table
+[0, 267]
+Related Objects: butter
+Step: Place the butter onto the rack
+[267, 429]
+Related Objects: butter, rack
+Step: Pick up the red coffee mug from coffee table
+[429, 724]
+Related Objects: red coffee mug
+Step: Place the red coffee mug onto the rack
+[724, 1001]
+Related Objects: red coffee mug, rack
+Step: Pick up the milk from coffee table
+[1001, 1400]
+Related Objects: milk
+Step: Pour out the milk from the milk container
+[1400, 1570]
+Related Objects: milk
+Step: Place down the milk onto coffee table
+[1570, 1747]
+Related Objects: milk, coffee table
+Step: Open the wooden cabinet top region
+[1747, 2063]
+Related Objects: wooden cabinet
+Step: Pick up the butter from the wooden cabinet top region
+[2063, 2762]
+Related Objects: butter, wooden cabinet
+Step: Place the butter on the coffee table
+[2762, 2907]
+Related Objects: butter

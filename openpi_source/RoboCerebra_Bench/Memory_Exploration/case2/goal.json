@@ -1,0 +1,82 @@
+{
+  "butter_1": [
+    {
+      "state_pair": [
+        "Open",
+        "wooden_cabinet_1_top_region"
+      ],
+      "task_step": 0
+    },
+    {
+      "state_pair": [
+        "Close",
+        "wooden_cabinet_1_top_region"
+      ],
+      "task_step": 1
+    },
+    {
+      "state_pair": [
+        "Open",
+        "wooden_cabinet_1_middle_region"
+      ],
+      "task_step": 2
+    },
+    {
+      "state_pair": [
+        "Pick",
+        "butter_1"
+      ],
+      "task_step": 3
+    },
+    {
+      "state_pair": [
+        "In",
+        "butter_1",
+        "kitchen_table_table_region"
+      ],
+      "task_step": 4
+    }
+  ],
+  "plate_1": [
+    {
+      "state_pair": [
+        "Pick",
+        "plate_1"
+      ],
+      "task_step": 8
+    },
+    {
+      "state_pair": [
+        "In",
+        "plate_1",
+        "wooden_shelf_1_top_side"
+      ],
+      "task_step": 9
+    }
+  ],
+  "cream_cheese_1": [
+    {
+      "state_pair": [
+        "Pick",
+        "cream_cheese_1"
+      ],
+      "task_step": 5
+    },
+    {
+      "state_pair": [
+        "Pour",
+        "cream_cheese_1",
+        "red_coffee_mug_1"
+      ],
+      "task_step": 6
+    },
+    {
+      "state_pair": [
+        "In",
+        "cream_cheese_1",
+        "kitchen_table_table_region"
+      ],
+      "task_step": 7
+    }
+  ]
+}

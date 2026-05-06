@@ -1,0 +1,43 @@
+Task: Heat the alphabet soup in a bowl using the microwave，pour a cup of milk into a mug,reposition the popcorn and check the white cabinet top region for any previously handled objects, placing them on the table if found.
+Step: Pick up the akita black bowl from coffee table.
+[0, 224]
+Related Objects: akita black bowl, white cabinet
+Step: Place the akita black bowl on table surface.
+[224, 300]
+Related Objects: akita black bowl, table surface
+Step: Pick up the popcorn from coffee table.
+[300, 435]
+Related Objects: popcorn
+Step: Place the popcorn on coffee table.
+[435, 503]
+Related Objects: popcorn
+Step: Pick up the alphabet soup from coffee table.
+[503, 648]
+Related Objects: alphabet soup, coffee table
+Step: Pour out the alphabet soup into the akita black bowl.
+[648, 826]
+Related Objects: alphabet soup, akita black bowl, table surface
+Step: Place the empty alphabet soup on table surface.
+[826, 1027]
+Related Objects: alphabet soup, table surface
+Step: Open the microwave at top side.
+[1027, 1526]
+Related Objects: microwave
+Step: Pick up the akita black bowl with soup from table surface.
+[1526, 1878]
+Related Objects: akita black bowl, table surface
+Step: Place the akita black bowl with soup into the microwave heating region.
+[1878, 2263]
+Related Objects: akita black bowl, microwave
+Step: Pick up the milk from its storage.
+[2263, 2499]
+Related Objects: milk
+Step: Pour out the milk into the white yellow mug.
+[2499, 2620]
+Related Objects: milk, white yellow mug, table surface
+Step: Place the milk on table surface.
+[2620, 2784]
+Related Objects: milk, table surface
+Step: Open the top region of the white cabinet
+[2784, 3143]
+Related Objects: white cabinet

@@ -1,0 +1,22 @@
+Task: Place the cream cheese into the short cabinet, the chocolate pudding into the bowl, and pour a glass of wine.
+Step: Open the short cabinet middle region
+[0, 458]
+Related Objects: short cabinet
+Step: Pick up the cream cheese from coffee table
+[458, 812]
+Related Objects: cream cheese, coffee table
+Step: Place down the cream cheese into short cabinet middle region
+[812, 978]
+Related Objects: cream cheese, short cabinet
+Step: Pick up the chocolate pudding from coffee table
+[978, 1140]
+Related Objects: chocolate pudding, coffee table
+Step: Place down the chocolate pudding into akita black bowl
+[1140, 1263]
+Related Objects: chocolate pudding, akita black bowl
+Step: Pick up the wine bottle from coffee table
+[1263, 1710]
+Related Objects: wine bottle, coffee table
+Step: Pour out the contents of wine bottle into white yellow mug
+[1710, 2283]
+Related Objects: wine bottle, white yellow mug

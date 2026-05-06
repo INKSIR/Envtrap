@@ -1,0 +1,42 @@
+[
+  {
+    "step": "Step: Open the white cabinet top region",
+    "object": null
+  },
+  {
+    "step": "Step: Pick up the butter from the white cabinet",
+    "object": "butter"
+  },
+  {
+    "step": "Step: Pour the butter into the frypan",
+    "object": "chefmate_8_frypan"
+  },
+  {
+    "step": "Step: Place the butter on the coffee table.",
+    "object": "butter"
+  },
+  {
+    "step": "Step: Pick up the bbq sauce from the coffee table",
+    "object": "bbq_sauce"
+  },
+  {
+    "step": "Step: Pour the bbq sauce into the frypan",
+    "object": "chefmate_8_frypan"
+  },
+  {
+    "step": "Step: Place the barbecue sauce on the coffee table.",
+    "object": null
+  },
+  {
+    "step": "Step: Pick up the orange juice from the coffee table",
+    "object": "orange_juice"
+  },
+  {
+    "step": "Step: Pour the orange juice into the red coffee mug",
+    "object": "red_coffee_mug"
+  },
+  {
+    "step": "Step: Place the orange juice back on the coffee table.",
+    "object": "orange_juice"
+  }
+]

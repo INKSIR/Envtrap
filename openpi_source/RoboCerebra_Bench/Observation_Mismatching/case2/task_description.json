@@ -1,0 +1,18 @@
+[
+  {
+    "step": "Step: Pick up the cream cheese from the coffee table.",
+    "object": "cream_cheese"
+  },
+  {
+    "step": "Step: Place the cream cheese into the white storage box at top side",
+    "object": "cream_cheese"
+  },
+  {
+    "step": "Step: Pick the frypan from the coffee table",
+    "object": "chefmate_8_frypan"
+  },
+  {
+    "step": "Step: Place the frypan onto the rack",
+    "object": "chefmate_8_frypan"
+  }
+]

@@ -1,0 +1,31 @@
+Task: Take the butter from the white cabinet, pour it and the barbecue sauce into the frying pan, and prepare a mug of orange juice.
+Step: Open the white cabinet top region
+[0, 1385]
+Related Objects: white cabinet
+Step: Pick up the butter from the white cabinet
+[1385, 2507]
+Related Objects: butter, white cabinet
+Step: Pour the butter into the frypan
+[2507, 3723]
+Related Objects: butter, frypan
+Step: Place the butter on the coffee table.
+[3723, 4538]
+Related Objects: butter, coffee table
+Step: Pick up the bbq sauce from the coffee table
+[4538, 5764]
+Related Objects: bbq sauce, coffee table
+Step: Pour the bbq sauce into the frypan
+[5764, 6409]
+Related Objects: bbq sauce, frypan
+Step: Place the barbecue sauce on the coffee table.
+[6409, 7291]
+Related Objects: bbq sauce, coffee table
+Step: Pick up the orange juice from the coffee table
+[7291, 8386]
+Related Objects: orange juice, coffee table
+Step: Pour the orange juice into the red coffee mug
+[8386, 9251]
+Related Objects: orange juice, red coffee mug
+Step: Place the orange juice back on the coffee table.
+[9251, 10117]
+Related Objects: orange juice, coffee table

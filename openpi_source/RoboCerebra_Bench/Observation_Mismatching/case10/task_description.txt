@@ -1,0 +1,40 @@
+Task: Place the cookies into the basket, pour the tomato sauce and BBQ sauce into the frying pan, pour the wine into the red coffee mug, and place the white-yellow mug into the wooden tray.
+Step: Pick up the cookies from the coffee table
+[0, 239]
+Related Objects: cookies, coffee table
+Step: Place down the cookies into basket in contain region
+[239, 345]
+Related Objects: cookies, basket
+Step: Pick up the tomato sauce from coffee table
+[345, 602]
+Related Objects: tomato sauce, coffee table
+Step: Pour out the tomato sauce onto frypan
+[602, 1107]
+Related Objects: tomato sauce, frypan
+Step: Place the tomato sauce on the coffee table
+[1107, 1373]
+Related Objects: tomato sauce, coffee table
+Step: Pick up the bbq sauce from the coffee table
+[1373, 1633]
+Related Objects: bbq sauce, coffee table
+Step: Pour out the bbq sauce onto frypan
+[1633, 1971]
+Related Objects: bbq sauce, frypan
+Step: Place the bbq sauce sauce on the coffee table
+[1971, 2333]
+Related Objects: bbq sauce, coffee table
+Step: Pick up the wine from coffee table
+[2333, 2662]
+Related Objects: wine, coffee table
+Step: Pour out the wine from wine bottle into red coffee mug
+[2662, 2929]
+Related Objects: wine bottle, red coffee mug
+Step: Place down the wine onto coffee table
+[2929, 3141]
+Related Objects: wine, coffee table
+Step: Pick up the white yellow mug from coffee table
+[3141, 3441]
+Related Objects: white yellow mug, coffee table
+Step: Place down the white yellow mug into wooden tray in contain region
+[3441, 3710]
+Related Objects: white yellow mug, wooden tray

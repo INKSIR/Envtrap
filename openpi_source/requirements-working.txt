@@ -1,0 +1,92 @@
+aiohappyeyeballs==2.6.1
+aiohttp==3.13.2
+aiosignal==1.4.0
+anaconda-anon-usage @ file:///croot/anaconda-anon-usage_1732732445543/work
+anyio==4.11.0
+archspec @ file:///croot/archspec_1709217642129/work
+argcomplete==3.6.3
+attrs==25.4.0
+boltons @ file:///work/perseverance-python-buildout/croot/boltons_1698851177130/work
+boto==2.49.0
+Brotli @ file:///croot/brotli-split_1714483155106/work
+cachetools==5.5.2
+certifi @ file:///home/conda/feedstock_root/build_artifacts/certifi_1759648874697/work/certifi
+cffi @ file:///croot/cffi_1726856441404/work
+charset-normalizer @ file:///croot/charset-normalizer_1721748349566/work
+click==8.3.0
+conda @ file:///home/conda/feedstock_root/build_artifacts/conda_1736947900115/work
+conda-anaconda-telemetry @ file:///croot/conda-anaconda-telemetry_1733258728466/work
+conda-content-trust @ file:///croot/conda-content-trust_1714483159009/work
+conda-libmamba-solver @ file:///croot/conda-libmamba-solver_1727775630457/work/src
+conda-package-handling @ file:///croot/conda-package-handling_1731369017509/work
+conda_package_streaming @ file:///croot/conda-package-streaming_1731366181659/work
+contourpy==1.3.3
+crcmod==1.7
+cryptography @ file:///croot/cryptography_1732129644106/work
+cycler==0.12.1
+distro @ file:///croot/distro_1714488253808/work
+fasteners==0.20
+filelock==3.20.0
+fonttools==4.60.1
+frozendict @ file:///croot/frozendict_1713194832637/work
+frozenlist==1.8.0
+fsspec==2025.10.0
+gcs-oauth2-boto-plugin==3.3
+google-apitools==0.5.35
+google-auth==2.39.0
+google-auth-httplib2==0.2.1
+google-reauth==0.1.1
+gsutil==5.35
+h11==0.16.0
+h5py==3.15.1
+hf-xet==1.2.0
+httpcore==1.0.9
+httplib2==0.20.4
+httpx==0.28.1
+huggingface_hub==1.1.2
+idna @ file:///croot/idna_1714398848350/work
+jsonpatch @ file:///croot/jsonpatch_1714483231291/work
+jsonpointer==2.1
+kiwisolver==1.4.9
+libmambapy @ file:///croot/mamba-split_1732896306512/work/libmambapy
+matplotlib==3.10.7
+menuinst @ file:///croot/menuinst_1731364904452/work
+monotonic==1.6
+multidict==6.7.0
+numpy==2.2.6
+oauth2client==4.1.3
+opencv-python==4.12.0.88
+packaging @ file:///croot/packaging_1720101850331/work
+pillow==12.0.0
+platformdirs @ file:///work/perseverance-python-buildout/croot/platformdirs_1701732573265/work
+pluggy @ file:///croot/pluggy_1733169602837/work
+propcache==0.4.1
+pyasn1==0.6.1
+pyasn1_modules==0.4.2
+pycosat @ file:///croot/pycosat_1714510623388/work
+pycparser @ file:///tmp/build/80754af9/pycparser_1636541352034/work
+pyOpenSSL==24.2.1
+pyparsing==3.2.5
+PySocks @ file:///work/perseverance-python-buildout/croot/pysocks_1698845478203/work
+python-dateutil==2.9.0.post0
+pyu2f==0.1.5
+PyYAML==6.0.3
+requests @ file:///croot/requests_1730999120400/work
+retry_decorator==1.1.1
+rsa==4.7.2
+ruamel.yaml @ file:///croot/ruamel.yaml_1727980156079/work
+ruamel.yaml.clib @ file:///croot/ruamel.yaml.clib_1727769819935/work
+scipy==1.16.3
+setuptools==75.1.0
+shellingham==1.5.4
+six==1.17.0
+sniffio==1.3.1
+tqdm @ file:///croot/tqdm_1724853939799/work
+truststore @ file:///work/perseverance-python-buildout/croot/truststore_1701735771625/work
+typer-slim==0.20.0
+typing_extensions==4.15.0
+urllib3 @ file:///croot/urllib3_1727769808118/work
+uv==0.9.7
+wheel==0.44.0
+yarl==1.22.0
+zstandard @ file:///croot/zstandard_1731356346222/work

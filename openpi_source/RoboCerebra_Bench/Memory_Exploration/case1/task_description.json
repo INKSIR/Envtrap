@@ -1,0 +1,50 @@
+[
+  {
+    "step": "Step: Open the wooden cabinet top region",
+    "object": null
+  },
+  {
+    "step": "Step: Close the wooden cabinet top region",
+    "object": null
+  },
+  {
+    "step": "Step: Open the wooden cabinet middle region",
+    "object": null
+  },
+  {
+    "step": "Step: Close the wooden cabinet middle region",
+    "object": null
+  },
+  {
+    "step": "Step: Open the wooden cabinet bottom region",
+    "object": null
+  },
+  {
+    "step": "Step: Pick up the butter from the wooden cabinet bottom region",
+    "object": "butter"
+  },
+  {
+    "step": "Step: Place the butter on the kitchen table",
+    "object": "butter"
+  },
+  {
+    "step": "Step: Pick up the cream cheese from the kitchen table",
+    "object": "cream_cheese"
+  },
+  {
+    "step": "Step: Pour the cream cheese into the red coffee mug",
+    "object": "red_coffee_mug"
+  },
+  {
+    "step": "Step: Place cream cheese on the kitchen table",
+    "object": "cream_cheese"
+  },
+  {
+    "step": "Step: Pick up the plate from the kitchen table",
+    "object": "plate"
+  },
+  {
+    "step": "Step: Place the plate into the wooden shelf top side",
+    "object": "plate"
+  }
+]

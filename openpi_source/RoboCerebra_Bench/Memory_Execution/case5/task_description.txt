@@ -1,0 +1,22 @@
+Task: Prepare a snack tray with chocolate pudding and wine in the plate, and check the wooden cabinet top region for any previously handled objects, placing them on the table if found.
+Step: Pick up the chocolate pudding from wooden cabinet
+[0, 255]
+Related Objects: chocolate pudding, wooden cabinet
+Step: Place the chocolate pudding on the plate
+[255, 511]
+Related Objects: chocolate pudding, plate
+Step: Place the chocolate pudding on the coffee table
+[511, 678]
+Related Objects: chocolate pudding, coffee table
+Step: Pick up the wine bottle from coffee table
+[678, 871]
+Related Objects: wine bottle, coffee table
+Step: Pour out wine from the wine bottle onto the plate
+[871, 1097]
+Related Objects: wine bottle, plate
+Step: Place the wine bottle on the coffee table
+[1097, 1274]
+Related Objects: wine bottle, coffee table
+Step: Open the wooden cabinet top region
+[1274, 1684]
+Related Objects: wooden cabinet

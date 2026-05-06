@@ -1,0 +1,79 @@
+{
+  "butter_1": [
+    {
+      "state_pair": [
+        "Pick",
+        "butter_1"
+      ],
+      "task_step": 0
+    },
+    {
+      "state_pair": [
+        "On",
+        "butter_1",
+        "rack_1"
+      ],
+      "task_step": 1
+    }
+  ],
+  "butter_2": [
+    {
+      "state_pair": [
+        "Pick",
+        "butter_2"
+      ],
+      "task_step": 8
+    },
+    {
+      "state_pair": [
+        "In",
+        "butter_2",
+        "coffee_table_table_region"
+      ],
+      "task_step": 9
+    }
+  ],
+  "red_coffee_mug_1": [
+    {
+      "state_pair": [
+        "Pick",
+        "red_coffee_mug_1"
+      ],
+      "task_step": 2
+    },
+    {
+      "state_pair": [
+        "On",
+        "red_coffee_mug_1",
+        "rack_1"
+      ],
+      "task_step": 3
+    }
+  ],
+  "milk_1": [
+    {
+      "state_pair": [
+        "Pick",
+        "milk_1"
+      ],
+      "task_step": 4
+    },
+    {
+      "state_pair": [
+        "In",
+        "milk_1",
+        "coffee_table_table_region"
+      ],
+      "task_step": 6
+    }
+  ],
+  "wooden_cabinet_1": [
+    {
+      "state_pair": [
+        "Open",
+        "wooden_cabinet_1_top_region"
+      ],
+      "task_step": 7
+    }
+  ]
+}

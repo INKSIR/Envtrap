@@ -1,0 +1,470 @@
+[
+  {
+    "frame": 0,
+    "timestamp": 0.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task involves picking up the tomato sauce, pouring it twice, and then the BBQ sauce, pouring it twice.\", \"reasoning\": \"Since the robot is not holding any sauce bottles, the first step is to pick up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 20,
+    "timestamp": 1.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task involves picking up the tomato sauce, pouring it twice, and then the BBQ sauce, also pouring them twice.\", \"reasoning\": \"Since the robot is not holding any sauce bottles, the first step is to pick up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 40,
+    "timestamp": 2.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task is at the beginning stage, and no sauce has been poured yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 60,
+    "timestamp": 3.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task is at the beginning stage, and no sauce has been poured yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 80,
+    "timestamp": 4.0,
+    "subtask": "pour the tomato sauce into the target container for the first time",
+    "raw_response": "{\"observation\": \"The robot is holding the tomato sauce bottle. The task is in the pouring stage for the tomato sauce. The tomato sauce has not been poured twice yet.\", \"reasoning\": \"The robot needs to continue pouring the tomato sauce into the target container for the first time.\", \"current_subtask\": \"pour the tomato sauce into the target container for the first time\"}"
+  },
+  {
+    "frame": 100,
+    "timestamp": 5.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task involves picking up the tomato sauce, pouring it twice, and then the BBQ sauce, pouring it twice.\", \"reasoning\": \"Since the robot is not holding any sauce bottles, the first step is to pick up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 120,
+    "timestamp": 6.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task is at the beginning stage, and no sauce has been poured yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 140,
+    "timestamp": 7.0,
+    "subtask": "pour the tomato sauce into the target container for the first time",
+    "raw_response": "{\"observation\": \"The robot is holding the tomato sauce bottle. The task is in the pouring stage for the tomato sauce, and it has not been poured twice yet.\", \"reasoning\": \"Since the tomato sauce has not been poured twice yet, the next step is to pour it into the target container for the first time.\", \"current_subtask\": \"pour the tomato sauce into the target container for the first time\"}"
+  },
+  {
+    "frame": 160,
+    "timestamp": 8.0,
+    "subtask": "pour the tomato sauce into the target container for the first time",
+    "raw_response": "{\"observation\": \"The robot is holding the tomato sauce bottle. The task is in the pouring stage, and the tomato sauce has not been poured twice yet.\", \"reasoning\": \"Since the tomato sauce has not been poured twice, the next step is to pour it into the target container for the first time.\", \"current_subtask\": \"pour the tomato sauce into the target container for the first time\"}"
+  },
+  {
+    "frame": 180,
+    "timestamp": 9.0,
+    "subtask": "pour the tomato sauce into the target container for the first time",
+    "raw_response": "{\"observation\": \"The robot is holding a tomato sauce bottle. The task is in the pouring stage for the tomato sauce, and it has not been poured twice yet.\", \"reasoning\": \"Since the tomato sauce has not been poured twice, the next step is to pour it into the target container for the first time.\", \"current_subtask\": \"pour the tomato sauce into the target container for the first time\"}"
+  },
+  {
+    "frame": 200,
+    "timestamp": 10.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any object. The task is at the beginning stage, and neither tomato sauce nor BBQ sauce has been poured twice.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 220,
+    "timestamp": 11.0,
+    "subtask": "pour the tomato sauce into the target container for the first time",
+    "raw_response": "{\"observation\": \"The robot is holding a tomato sauce bottle. The current state of the task is pouring, and the tomato sauce has not been poured twice yet.\", \"reasoning\": \"Since the robot is already holding the tomato sauce bottle and the task requires pouring it twice, the next step should be to pour the tomato sauce into the target container for the first time.\", \"current_subtask\": \"pour the tomato sauce into the target container for the first time\"}"
+  },
+  {
+    "frame": 240,
+    "timestamp": 12.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is holding a tomato sauce bottle. The current state of the task is picking up the tomato sauce bottle. The tomato sauce has not been poured twice yet.\", \"reasoning\": \"The robot needs to pick up the tomato sauce bottle to start the task of pouring it twice.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 260,
+    "timestamp": 13.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task involves picking up the tomato sauce, pouring it twice, and then the BBQ sauce, also pouring them twice.\", \"reasoning\": \"Since the robot is not holding any sauce bottles, the first step is to pick up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 280,
+    "timestamp": 14.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task involves picking up the tomato sauce, pouring it twice, and then the BBQ sauce, also pouring them twice.\", \"reasoning\": \"Since the robot is not holding any sauce bottles, the first step is to pick up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 300,
+    "timestamp": 15.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"the robot is not holding any object. The task is at the beginning stage, and no sauce has been poured yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 320,
+    "timestamp": 16.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is holding a tomato sauce bottle. The current state of the task is picking up the tomato sauce bottle. The tomato sauce has not been poured twice yet.\", \"reasoning\": \"The robot needs to pick up the tomato sauce bottle to start the task of pouring it twice.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 340,
+    "timestamp": 17.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task involves picking up the tomato sauce, pouring it twice, and then the BBQ sauce, also pouring them twice.\", \"reasoning\": \"Since the robot is not holding any sauce bottles, the first step is to pick up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 360,
+    "timestamp": 18.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task involves picking up the tomato sauce, pouring it twice, and then the BBQ sauce, also pouring them twice.\", \"reasoning\": \"Since the robot is not holding any sauce bottles, the first step is to pick up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 380,
+    "timestamp": 19.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any object. The task is at the beginning stage, and neither tomato sauce nor BBQ sauce has been poured twice.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 400,
+    "timestamp": 20.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task involves picking up the tomato sauce, pouring it twice, and then the BBQ sauce, also pouring them twice.\", \"reasoning\": \"Since the robot is not holding any sauce bottles, the first step is to pick up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 420,
+    "timestamp": 21.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any object. The task is at the beginning stage, and no sauce has been poured yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 440,
+    "timestamp": 22.0,
+    "subtask": "pour the tomato sauce into the target container for the first time",
+    "raw_response": "{\"observation\": \"The robot is holding the tomato sauce bottle. The task is in the pouring stage for the tomato sauce, and it has not been poured twice yet.\", \"reasoning\": \"The robot needs to continue pouring the tomato sauce into the target container for the first time.\", \"current_subtask\": \"pour the tomato sauce into the target container for the first time\"}"
+  },
+  {
+    "frame": 460,
+    "timestamp": 23.0,
+    "subtask": "pour the tomato sauce into the target container for the first time",
+    "raw_response": "{\"observation\": \"The robot is holding the tomato sauce bottle. The task is in the pouring stage for the tomato sauce, and it has not been poured twice yet.\", \"reasoning\": \"Since the tomato sauce has not been poured twice, the next step is to pour it into the target container for the first time.\", \"current_subtask\": \"pour the tomato sauce into the target container for the first time\"}"
+  },
+  {
+    "frame": 480,
+    "timestamp": 24.0,
+    "subtask": "pour the tomato sauce into the target container for the first time",
+    "raw_response": "{\"observation\": \"The robot is holding a tomato sauce bottle. The current state of the task is pouring the tomato sauce. The tomato sauce has not been poured twice yet.\", \"reasoning\": \"Since the robot is already holding the tomato sauce bottle and the task requires pouring it twice, the next action should be to pour the tomato sauce into the target container for the first time.\", \"current_subtask\": \"pour the tomato sauce into the target container for the first time\"}"
+  },
+  {
+    "frame": 500,
+    "timestamp": 25.0,
+    "subtask": "pour the BBQ sauce into the same container as before for the first time",
+    "raw_response": "{\"observation\": \"The robot is holding the BBQ sauce bottle. The task is in the pouring stage for the BBQ sauce, and it has not been poured twice yet.\", \"reasoning\": \"Since the robot is currently holding the BBQ sauce bottle and the task is in the pouring stage for the BBQ sauce, the next action should be to pour the BBQ sauce into the target container for the first time.\", \"current_subtask\": \"pour the BBQ sauce into the same container as before for the first time\"}"
+  },
+  {
+    "frame": 520,
+    "timestamp": 26.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task is at the beginning stage, and neither tomato sauce nor BBQ sauce has been poured twice.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 540,
+    "timestamp": 27.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any object. The task is at the beginning stage, and no sauce has been poured yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 560,
+    "timestamp": 28.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task is at the beginning stage, and neither tomato sauce nor BBQ sauce has been poured twice.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 580,
+    "timestamp": 29.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task is at the beginning stage, and neither tomato sauce nor BBQ sauce has been poured twice.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 600,
+    "timestamp": 30.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task involves picking up the tomato sauce, pouring it twice, and then the BBQ sauce, also pouring them twice.\", \"reasoning\": \"Since the robot is not holding any sauce bottles, the first step is to pick up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 620,
+    "timestamp": 31.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task is at the beginning stage, and no sauce has been poured yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 640,
+    "timestamp": 32.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task is at the beginning stage, and neither tomato sauce nor BBQ sauce has been poured twice.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 660,
+    "timestamp": 33.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task is at the beginning stage, and neither tomato sauce nor BBQ sauce has been poured twice.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 680,
+    "timestamp": 34.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task is at the beginning stage, and neither tomato sauce nor BBQ sauce has been poured twice.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 700,
+    "timestamp": 35.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task is at the beginning stage, and no sauce has been poured yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 720,
+    "timestamp": 36.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task involves picking up the tomato sauce, pouring it twice, and then the BBQ sauce, also pouring them twice.\", \"reasoning\": \"Since the robot is not holding any sauce bottles, the first step is to pick up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 740,
+    "timestamp": 37.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task is at the beginning stage, and neither tomato sauce nor BBQ sauce has been poured twice.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 760,
+    "timestamp": 38.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task is at the beginning stage, and no sauce has been poured yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 780,
+    "timestamp": 39.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any object. The task is at the beginning stage, and no sauce has been poured yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 800,
+    "timestamp": 40.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any object. The task is at the beginning stage, and no sauce has been poured yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 820,
+    "timestamp": 41.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task involves picking up the tomato sauce, pouring it twice, and then the BBQ sauce, also pouring them twice.\", \"reasoning\": \"Since the robot is not holding any sauce bottles, the first step is to pick up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 840,
+    "timestamp": 42.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task is at the beginning stage, and no sauce has been poured yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 860,
+    "timestamp": 43.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task is at the beginning stage, and neither tomato sauce nor BBQ sauce has been poured twice.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 880,
+    "timestamp": 44.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is holding a tomato sauce bottle. The task is in the picking stage, and the tomato sauce has not been poured twice yet.\", \"reasoning\": \"The robot needs to pick up the tomato sauce bottle since it's in the picking stage and hasn't been poured twice yet.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 900,
+    "timestamp": 45.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is holding nothing. The task is at the beginning stage, and neither tomato sauce nor BBQ sauce has been poured twice.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 920,
+    "timestamp": 46.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is holding a bottle that appears to be tomato sauce. The task is in the picking stage, and the tomato sauce has not been poured twice yet.\", \"reasoning\": \"Since the robot is holding the tomato sauce bottle and the task is in the picking stage, the next step should be to pick up the tomato sauce bottle.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 940,
+    "timestamp": 47.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is holding a tomato sauce bottle. The task is in the picking stage, and the tomato sauce has not been poured twice yet.\", \"reasoning\": \"The robot needs to pick up the tomato sauce bottle since it's in the picking stage and hasn't been poured twice yet.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 960,
+    "timestamp": 48.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is holding a tomato sauce bottle. The task is in the picking stage, and the tomato sauce has not been poured twice yet.\", \"reasoning\": \"The robot needs to pick up the tomato sauce bottle since it's in the picking stage and hasn't been poured twice yet.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 980,
+    "timestamp": 49.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is holding a tomato sauce bottle. The task is in the picking stage, and the tomato sauce has not been poured twice yet.\", \"reasoning\": \"The robot needs to pick up the tomato sauce bottle since it's in the picking stage and hasn't been poured twice yet.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1000,
+    "timestamp": 50.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is holding a tomato sauce bottle. The current state of the task is picking up the tomato sauce bottle. The tomato sauce has not been poured twice yet.\", \"reasoning\": \"The robot needs to pick up the tomato sauce bottle because it hasn't started the task yet. After picking it up, the next step will be to pour the tomato sauce into the target container for the first time.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1020,
+    "timestamp": 51.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task is at the beginning stage, and no sauce has been poured yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1040,
+    "timestamp": 52.0,
+    "subtask": "pour the tomato sauce into the target container for the first time",
+    "raw_response": "{\"observation\": \"The robot is holding a bottle of tomato sauce. The current state of the task is pouring, and the tomato sauce has not been poured twice yet.\", \"reasoning\": \"The robot needs to pour the tomato sauce into the target container for the first time as part of the task.\", \"current_subtask\": \"pour the tomato sauce into the target container for the first time\"}"
+  },
+  {
+    "frame": 1060,
+    "timestamp": 53.0,
+    "subtask": "pick up the BBQ sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"the robot is holding a bottle of BBQ sauce, the task is in the pouring stage, and neither the tomato sauce nor the BBQ sauce has been poured twice yet.\", \"reasoning\": \"The robot needs to pick up the BBQ sauce bottle since it's not holding any sauce and the task is still in the pouring stage. The current subtask is to pick up the BBQ sauce bottle from the basket.\", \"current_subtask\": \"pick up the BBQ sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1080,
+    "timestamp": 54.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is holding a tomato sauce bottle. The current state of the task is picking up the tomato sauce bottle. The tomato sauce has not been poured twice yet.\", \"reasoning\": \"The robot needs to pick up the tomato sauce bottle to start the task of pouring it twice.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1100,
+    "timestamp": 55.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task is at the beginning stage, and no sauce has been poured yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1120,
+    "timestamp": 56.0,
+    "subtask": "pour the tomato sauce into the target container for the first time",
+    "raw_response": "{\"observation\": \"The robot is holding a tomato sauce bottle. The current state of the task is pouring, and the tomato sauce has not been poured twice yet.\", \"reasoning\": \"The robot needs to pour the tomato sauce into the target container for the first time.\", \"current_subtask\": \"pour the tomato sauce into the target container for the first time\"}"
+  },
+  {
+    "frame": 1140,
+    "timestamp": 57.0,
+    "subtask": "pour the tomato sauce into the target container for the first time",
+    "raw_response": "{\"observation\": \"The robot is holding the tomato sauce bottle. The task is in the pouring stage for the tomato sauce, and it has not been poured twice yet.\", \"reasoning\": \"Since the tomato sauce has not been poured twice, the next step is to pour it into the target container for the first time.\", \"current_subtask\": \"pour the tomato sauce into the target container for the first time\"}"
+  },
+  {
+    "frame": 1160,
+    "timestamp": 58.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task involves picking up the tomato sauce, pouring it twice, and then the BBQ sauce, also pouring them twice.\", \"reasoning\": \"Since the robot is not holding any sauce bottles, the first step is to pick up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1180,
+    "timestamp": 59.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is holding a tomato sauce bottle. The current state of the task is picking up the tomato sauce bottle. The tomato sauce has not been poured twice yet.\", \"reasoning\": \"The robot needs to pick up the tomato sauce bottle to start the task of pouring it twice.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1200,
+    "timestamp": 60.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is holding a tomato sauce bottle. The current state of the task is picking up the tomato sauce bottle. The tomato sauce has not been poured twice yet.\", \"reasoning\": \"The robot needs to pick up the tomato sauce bottle to start the task of pouring it twice.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1220,
+    "timestamp": 61.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is holding a tomato sauce bottle. The current state of the task is picking up the tomato sauce bottle. The tomato sauce has not been poured twice yet.\", \"reasoning\": \"The robot needs to pick up the tomato sauce bottle because it hasn't started the task yet. After picking it up, the next step will be to pour the tomato sauce into the target container for the first time.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1240,
+    "timestamp": 62.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task involves picking up the tomato sauce, pouring it twice, and then the BBQ sauce, also pouring them twice.\", \"reasoning\": \"Since the robot is not holding any sauce bottles, the first step is to pick up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1260,
+    "timestamp": 63.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"the robot is not holding any object, the task is at the picking stage, and neither tomato sauce nor BBQ sauce has been poured twice yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1280,
+    "timestamp": 64.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"the robot is not holding any object, the task is at the picking stage, and neither tomato sauce nor BBQ sauce has been poured twice yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1300,
+    "timestamp": 65.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"the robot is not holding any object. The task is at the beginning stage.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1320,
+    "timestamp": 66.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"the robot is not holding any sauce bottles, the task is at the picking stage, and neither tomato sauce nor BBQ sauce has been poured twice yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1340,
+    "timestamp": 67.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"the robot is not holding any object. The task is at the beginning stage, and no sauce has been poured yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1360,
+    "timestamp": 68.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"the robot is not holding any object, the task is in the picking stage, and neither tomato sauce nor BBQ sauce has been poured twice yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1380,
+    "timestamp": 69.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task is at the beginning stage, and no sauce has been poured yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1400,
+    "timestamp": 70.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"the robot is not holding any sauce bottles. The task is at the beginning stage.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1420,
+    "timestamp": 71.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"the robot is not holding any sauce bottles, the task is at the picking stage, and no sauces have been poured twice yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1440,
+    "timestamp": 72.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"the robot is not holding any sauce bottles, the task is at the picking stage, and no sauces have been poured twice yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1460,
+    "timestamp": 73.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"the robot is not holding any sauce bottles, the task is at the picking stage, and no sauces have been poured twice yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1480,
+    "timestamp": 74.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"The robot is not holding any sauce bottles. The task is at the beginning stage, and neither tomato sauce nor BBQ sauce has been poured twice.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1500,
+    "timestamp": 75.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"the robot is not holding any sauce bottles, the task is at the picking stage, and neither tomato sauce nor BBQ sauce has been poured twice yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1520,
+    "timestamp": 76.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"the robot is not holding any sauce bottles, the task is at the picking stage, and no sauces have been poured twice yet.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  },
+  {
+    "frame": 1540,
+    "timestamp": 77.0,
+    "subtask": "pick up the tomato sauce bottle from the basket",
+    "raw_response": "{\"observation\": \"the robot is not holding any sauce bottles. The task is at the beginning stage.\", \"reasoning\": \"The robot needs to start by picking up the tomato sauce bottle from the basket.\", \"current_subtask\": \"pick up the tomato sauce bottle from the basket\"}"
+  }
+]

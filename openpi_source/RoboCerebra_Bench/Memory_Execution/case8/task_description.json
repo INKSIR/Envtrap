@@ -1,0 +1,58 @@
+[
+  {
+    "step": "Step: Pick up the akita black bowl from coffee table.",
+    "object": "akita_black_bowl"
+  },
+  {
+    "step": "Step: Place the akita black bowl on table surface.",
+    "object": "akita_black_bowl"
+  },
+  {
+    "step": "Step: Pick up the popcorn from coffee table.",
+    "object": "popcorn"
+  },
+  {
+    "step": "Step: Place the popcorn on coffee table.",
+    "object": "popcorn"
+  },
+  {
+    "step": "Step: Pick up the alphabet soup from coffee table.",
+    "object": "alphabet_soup"
+  },
+  {
+    "step": "Step: Pour out the alphabet soup into the akita black bowl.",
+    "object": "akita_black_bowl"
+  },
+  {
+    "step": "Step: Place the empty alphabet soup on table surface.",
+    "object": "alphabet_soup"
+  },
+  {
+    "step": "Step: Open the microwave at top side.",
+    "object": null
+  },
+  {
+    "step": "Step: Pick up the akita black bowl with soup from table surface.",
+    "object": "akita_black_bowl"
+  },
+  {
+    "step": "Step: Place the akita black bowl with soup into the microwave heating region.",
+    "object": "akita_black_bowl"
+  },
+  {
+    "step": "Step: Pick up the milk from its storage.",
+    "object": "milk"
+  },
+  {
+    "step": "Step: Pour out the milk into the white yellow mug.",
+    "object": "white_yellow_mug"
+  },
+  {
+    "step": "Step: Place the milk on table surface.",
+    "object": "milk"
+  },
+  {
+    "step": "Step: Open the top region of the white cabinet",
+    "object": null
+  }
+]

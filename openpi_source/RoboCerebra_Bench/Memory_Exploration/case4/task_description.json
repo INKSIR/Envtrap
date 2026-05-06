@@ -1,0 +1,42 @@
+[
+  {
+    "step": "Step: Open the wooden cabinet top region.",
+    "object": null
+  },
+  {
+    "step": "Step: Pick up the frypan on the table.",
+    "object": "chefmate_8_frypan"
+  },
+  {
+    "step": "Step: Place frypan on flat stove cook region.",
+    "object": "chefmate_8_frypan"
+  },
+  {
+    "step": "Step: Pick up butter from wooden cabinet.",
+    "object": "butter"
+  },
+  {
+    "step": "Step: Place butter into frypan.",
+    "object": "chefmate_8_frypan"
+  },
+  {
+    "step": "Step: Put the butter on the coffee table.",
+    "object": "butter"
+  },
+  {
+    "step": "Step: Turn on the flat stove cook region.",
+    "object": null
+  },
+  {
+    "step": "Step: Pick up wine bottle from coffee table.",
+    "object": "wine_bottle"
+  },
+  {
+    "step": "Step: Pour wine from wine bottle into white yellow mug.",
+    "object": "white_yellow_mug"
+  },
+  {
+    "step": "Step: Place the wine bottle on the coffee table",
+    "object": "wine_bottle"
+  }
+]

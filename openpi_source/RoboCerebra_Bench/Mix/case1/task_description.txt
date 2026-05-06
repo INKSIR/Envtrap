@@ -1,0 +1,37 @@
+Task: Find and pick the butter from the wooden cabinet, pour the cream cheese from the kitchen table into the red coffee mug, and put the plate onto the top side of the wooden shelf.
+Step: Open the wooden cabinet top region
+[0, 550]
+Related Objects: wooden cabinet
+Step: Close the wooden cabinet top region
+[550, 606]
+Related Objects: wooden cabinet
+Step: Open the wooden cabinet middle region
+[606, 785]
+Related Objects: wooden cabinet
+Step: Close the wooden cabinet middle region
+[785, 1013]
+Related Objects: wooden cabinet
+Step: Open the wooden cabinet bottom region
+[1013, 2079]
+Related Objects: wooden cabinet
+Step: Pick up the butter from the wooden cabinet bottom region
+[2079, 3430]
+Related Objects: butter, kitchen table
+Step: Place the butter on the kitchen table
+[3430, 3550]
+Related Objects: butter, kitchen table
+Step: Pick up the cream cheese from the kitchen table
+[3550, 4700]
+Related Objects: cream cheese, kitchen table
+Step: Pour the cream cheese into the red coffee mug
+[4700, 5097]
+Related Objects: cream cheese, red coffee mug
+Step: Place cream cheese on the kitchen table
+[5097, 5255]
+Related Objects: cream cheese, red coffee mug
+Step: Pick up the plate from the kitchen table
+[5255, 6475]
+Related Objects: plate, kitchen table
+Step: Place the plate into the wooden shelf top side
+[6475, 6882]
+Related Objects: plate, wooden shelf

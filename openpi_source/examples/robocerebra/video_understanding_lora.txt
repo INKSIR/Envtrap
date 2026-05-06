@@ -1,0 +1,5 @@
+Video: /data/LFT-W01_data/lhs_data/MEM/openpi/data/collected_data_tomato_bbq_memer_v2/full_video/long_task_full_seed0.avi
+Frames sampled: 16
+LoRA: /data/LFT-W01_data/lhs_data/MEM/openpi/output/memer_qwen2.5_vl_lora/v6-20260115-032009/checkpoint-360
+============================================================
+The robot first picks up the cylindrical bottle (tomato sauce) and places it into the basket. Then, it picks up the conical red bottle (BBQ sauce) and places it into the basket as well. Finally, the robot returns both bottles to the basket.

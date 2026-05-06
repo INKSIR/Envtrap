@@ -1,0 +1,22 @@
+Task: Place the boxes of chocolate pudding and butter into a bowl and heat the pan.
+Step: Pick up chocolate pudding from coffee table
+[0, 232]
+Related Objects: chocolate pudding, coffee table
+Step: Place chocolate pudding into akita black bowl
+[232, 443]
+Related Objects: chocolate pudding, akita black bowl
+Step: Pick up butter from coffee table
+[443, 591]
+Related Objects: butter, coffee table
+Step: Place butter into akita black bowl
+[591, 777]
+Related Objects: butter,akita black bowl
+Step: Turn on flat stove in cook region
+[777, 1128]
+Related Objects: flat stove
+Step: Pick up frypan from coffee table
+[1128, 1502]
+Related Objects: frypan, coffee table
+Step: Place frypan on flat stove in cook region
+[1502, 2028]
+Related Objects: frypan, flat stove

@@ -1,0 +1,912 @@
+{"episode_index": 0, "tasks": ["Pick up the chocolate pudding from coffee table"], "length": 71}
+{"episode_index": 1, "tasks": ["Pour out the tomato sauce onto the plate"], "length": 46}
+{"episode_index": 2, "tasks": ["Place butter into akita black bowl"], "length": 67}
+{"episode_index": 3, "tasks": ["Pick up chocolate pudding from coffee table"], "length": 63}
+{"episode_index": 4, "tasks": ["Place down the chocolate pudding into akita black bowl"], "length": 41}
+{"episode_index": 5, "tasks": ["Place down the chocolate pudding into the white bowl"], "length": 91}
+{"episode_index": 6, "tasks": ["Place the tomato sauce on the coffee table"], "length": 83}
+{"episode_index": 7, "tasks": ["Pick up the cookies from the coffee table"], "length": 53}
+{"episode_index": 8, "tasks": ["Pour out the wine from wine bottle into red coffee mug"], "length": 57}
+{"episode_index": 9, "tasks": ["Place chocolate pudding into akita black bowl"], "length": 31}
+{"episode_index": 10, "tasks": ["Place cream cheese into white bowl"], "length": 48}
+{"episode_index": 11, "tasks": ["Pick up cream cheese from coffee table"], "length": 58}
+{"episode_index": 12, "tasks": ["Pick up the chocolate pudding from the coffee table"], "length": 48}
+{"episode_index": 13, "tasks": ["Place the wine bottle on the coffee table"], "length": 49}
+{"episode_index": 14, "tasks": ["Place down the wine onto coffee table"], "length": 57}
+{"episode_index": 15, "tasks": ["Place the cookies on the plate"], "length": 63}
+{"episode_index": 16, "tasks": ["Pick up popcorn from coffee table"], "length": 148}
+{"episode_index": 17, "tasks": ["Place the tomato sauce on the coffee table"], "length": 72}
+{"episode_index": 18, "tasks": ["Pick up the chocolate pudding from wooden cabinet top side"], "length": 135}
+{"episode_index": 19, "tasks": ["Place down the cream cheese into short cabinet middle region"], "length": 81}
+{"episode_index": 20, "tasks": ["Pick up the butter from coffee table"], "length": 104}
+{"episode_index": 21, "tasks": ["Pick up butter from coffee table"], "length": 134}
+{"episode_index": 22, "tasks": ["Open the short cabinet in middle region"], "length": 141}
+{"episode_index": 23, "tasks": ["Place down the cookies into basket in contain region"], "length": 39}
+{"episode_index": 24, "tasks": ["Place down the butter into the short cabinet in middle region"], "length": 30}
+{"episode_index": 25, "tasks": ["Pick up the cookies from dining set group"], "length": 80}
+{"episode_index": 26, "tasks": ["Place down the cookies into the white bowl"], "length": 75}
+{"episode_index": 27, "tasks": ["Pick up the chocolate pudding from coffee table"], "length": 71}
+{"episode_index": 28, "tasks": ["Place down butter into white storage box placed at left side"], "length": 100}
+{"episode_index": 29, "tasks": ["Place the plate on dining set group"], "length": 55}
+{"episode_index": 30, "tasks": ["Pick up the popcorn from dining set group"], "length": 98}
+{"episode_index": 31, "tasks": ["Pick up the wine bottle from coffee table"], "length": 203}
+{"episode_index": 32, "tasks": ["Place the tomato sauce on the coffee table"], "length": 72}
+{"episode_index": 33, "tasks": ["Pick up the white bowl from the coffee table"], "length": 129}
+{"episode_index": 34, "tasks": ["Pick up cream cheese from coffee table"], "length": 58}
+{"episode_index": 35, "tasks": ["Place the wine bottle on the coffee table"], "length": 49}
+{"episode_index": 36, "tasks": ["Place the chocolate pudding on the plate"], "length": 96}
+{"episode_index": 37, "tasks": ["Pick up the chocolate pudding from coffee table"], "length": 71}
+{"episode_index": 38, "tasks": ["Place down the chocolate pudding into akita black bowl"], "length": 41}
+{"episode_index": 39, "tasks": ["Turn on flat stove in cook region"], "length": 113}
+{"episode_index": 40, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 118}
+{"episode_index": 41, "tasks": ["Pick up the bbq sauce from the coffee table"], "length": 61}
+{"episode_index": 42, "tasks": ["Place down the wine onto coffee table"], "length": 57}
+{"episode_index": 43, "tasks": ["Pour out the bbq sauce onto frypan"], "length": 95}
+{"episode_index": 44, "tasks": ["Open the short cabinet middle region"], "length": 138}
+{"episode_index": 45, "tasks": ["Pick up the cookies from the coffee table"], "length": 46}
+{"episode_index": 46, "tasks": ["Pick up the plate from coffee table"], "length": 58}
+{"episode_index": 47, "tasks": ["Open the short cabinet middle region"], "length": 138}
+{"episode_index": 48, "tasks": ["Place down the cookies into the white bowl"], "length": 75}
+{"episode_index": 49, "tasks": ["Pick up the white bowl from the wooden cabinet at top side"], "length": 95}
+{"episode_index": 50, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 42}
+{"episode_index": 51, "tasks": ["Place the frypan onto the rack"], "length": 277}
+{"episode_index": 52, "tasks": ["Pour out the contents of wine bottle into white yellow mug"], "length": 142}
+{"episode_index": 53, "tasks": ["Pick up frypan from coffee table"], "length": 105}
+{"episode_index": 54, "tasks": ["Pick up the wine bottle from coffee table"], "length": 203}
+{"episode_index": 55, "tasks": ["Open the microwave"], "length": 190}
+{"episode_index": 56, "tasks": ["Pick up the white bowl from the wooden cabinet at top side"], "length": 95}
+{"episode_index": 57, "tasks": ["Turn on flat stove in cook region"], "length": 113}
+{"episode_index": 58, "tasks": ["Pick up the wine from coffee table"], "length": 100}
+{"episode_index": 59, "tasks": ["Place the frypan onto the rack"], "length": 277}
+{"episode_index": 60, "tasks": ["Place the cookies on the plate"], "length": 63}
+{"episode_index": 61, "tasks": ["Pick up the cream cheese from the coffee table"], "length": 63}
+{"episode_index": 62, "tasks": ["Pick up popcorn from coffee table"], "length": 148}
+{"episode_index": 63, "tasks": ["Pick up the white bowl from the wooden cabinet at top side"], "length": 95}
+{"episode_index": 64, "tasks": ["Pick up the white bowl from the coffee table"], "length": 129}
+{"episode_index": 65, "tasks": ["Pick up the white bowl from the wooden cabinet at top side"], "length": 95}
+{"episode_index": 66, "tasks": ["Place down the white yellow mug into wooden tray in contain region"], "length": 106}
+{"episode_index": 67, "tasks": ["Turn on flat stove in cook region"], "length": 113}
+{"episode_index": 68, "tasks": ["Place down butter into white storage box placed at left side"], "length": 100}
+{"episode_index": 69, "tasks": ["Place the wine bottle on the coffee table"], "length": 49}
+{"episode_index": 70, "tasks": ["Pour out wine from the wine bottle onto the plate"], "length": 46}
+{"episode_index": 71, "tasks": ["Pick up the white yellow mug from coffee table"], "length": 100}
+{"episode_index": 72, "tasks": ["Pick up popcorn from coffee table"], "length": 148}
+{"episode_index": 73, "tasks": ["Pick up cream cheese from coffee table"], "length": 57}
+{"episode_index": 74, "tasks": ["Pick up the wine bottle from coffee table"], "length": 148}
+{"episode_index": 75, "tasks": ["Open the microwave"], "length": 190}
+{"episode_index": 76, "tasks": ["Pick up the cream cheese from the coffee table"], "length": 63}
+{"episode_index": 77, "tasks": ["Pick up cream cheese from coffee table"], "length": 57}
+{"episode_index": 78, "tasks": ["Pick up cream cheese from coffee table"], "length": 57}
+{"episode_index": 79, "tasks": ["Place the chocolate pudding on the plate"], "length": 96}
+{"episode_index": 80, "tasks": ["Pick up the wine bottle from dining set group"], "length": 134}
+{"episode_index": 81, "tasks": ["Pick up chocolate pudding from coffee table"], "length": 63}
+{"episode_index": 82, "tasks": ["Pick up the wine from coffee table"], "length": 100}
+{"episode_index": 83, "tasks": ["Pick up cream cheese from coffee table"], "length": 57}
+{"episode_index": 84, "tasks": ["Place butter into akita black bowl"], "length": 67}
+{"episode_index": 85, "tasks": ["Pick up chocolate pudding from coffee table"], "length": 63}
+{"episode_index": 86, "tasks": ["Pour out the wine from wine bottle into red coffee mug"], "length": 57}
+{"episode_index": 87, "tasks": ["Pour out the wine bottle onto the plate"], "length": 87}
+{"episode_index": 88, "tasks": ["Place chocolate pudding into akita black bowl"], "length": 31}
+{"episode_index": 89, "tasks": ["Open the short cabinet middle region"], "length": 138}
+{"episode_index": 90, "tasks": ["Pour out the bbq sauce onto frypan"], "length": 95}
+{"episode_index": 91, "tasks": ["Pick up the cookies from dining set group"], "length": 80}
+{"episode_index": 92, "tasks": ["Place the cookies on the coffee table"], "length": 27}
+{"episode_index": 93, "tasks": ["Pick up cream cheese from coffee table"], "length": 57}
+{"episode_index": 94, "tasks": ["Pick up the white yellow mug from coffee table"], "length": 100}
+{"episode_index": 95, "tasks": ["Place frypan on flat stove in cook region"], "length": 197}
+{"episode_index": 96, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 118}
+{"episode_index": 97, "tasks": ["Place the plate on dining set group"], "length": 55}
+{"episode_index": 98, "tasks": ["Place the cream cheese into the white storage box at top side"], "length": 113}
+{"episode_index": 99, "tasks": ["Pick up the wine bottle from dining set group"], "length": 134}
+{"episode_index": 100, "tasks": ["Pick up the wine from coffee table"], "length": 100}
+{"episode_index": 101, "tasks": ["Pick up the cookies from the coffee table"], "length": 53}
+{"episode_index": 102, "tasks": ["Pick up popcorn from coffee table"], "length": 77}
+{"episode_index": 103, "tasks": ["Pour out the contents of wine bottle into white yellow mug"], "length": 142}
+{"episode_index": 104, "tasks": ["Pick up the wine bottle from coffee table"], "length": 148}
+{"episode_index": 105, "tasks": ["Pour out the tomato sauce onto frypan"], "length": 114}
+{"episode_index": 106, "tasks": ["Pick up frypan from coffee table"], "length": 105}
+{"episode_index": 107, "tasks": ["Place the cookies on the coffee table"], "length": 27}
+{"episode_index": 108, "tasks": ["Pick up the white bowl from the wooden cabinet at top side"], "length": 95}
+{"episode_index": 109, "tasks": ["Turn on flat stove in cook region"], "length": 113}
+{"episode_index": 110, "tasks": ["Pick up the cookies from dining set group"], "length": 80}
+{"episode_index": 111, "tasks": ["Pick up butter from coffee table"], "length": 134}
+{"episode_index": 112, "tasks": ["Pick up the wine bottle from dining set group"], "length": 134}
+{"episode_index": 113, "tasks": ["Pick up frypan from coffee table"], "length": 105}
+{"episode_index": 114, "tasks": ["Place the popcorn on dining set group"], "length": 41}
+{"episode_index": 115, "tasks": ["Pour out wine from the wine bottle onto the plate"], "length": 46}
+{"episode_index": 116, "tasks": ["Pick up the chocolate pudding from coffee table"], "length": 71}
+{"episode_index": 117, "tasks": ["Place down the butter into the short cabinet in middle region"], "length": 30}
+{"episode_index": 118, "tasks": ["Pick up the cookies from the coffee table"], "length": 46}
+{"episode_index": 119, "tasks": ["Place down butter into white storage box placed at left side"], "length": 100}
+{"episode_index": 120, "tasks": ["Pick up the cream cheese from coffee table"], "length": 139}
+{"episode_index": 121, "tasks": ["Place the cookies on the plate"], "length": 63}
+{"episode_index": 122, "tasks": ["Place the plate on dining set group"], "length": 55}
+{"episode_index": 123, "tasks": ["Pour out the wine bottle onto the plate"], "length": 87}
+{"episode_index": 124, "tasks": ["Pick up cream cheese from coffee table"], "length": 58}
+{"episode_index": 125, "tasks": ["Open the short cabinet in middle region"], "length": 141}
+{"episode_index": 126, "tasks": ["Place the cookies on the plate"], "length": 63}
+{"episode_index": 127, "tasks": ["Place down the cookies into basket in contain region"], "length": 39}
+{"episode_index": 128, "tasks": ["Pick up butter from coffee table"], "length": 64}
+{"episode_index": 129, "tasks": ["Place the cream cheese into the white storage box at top side"], "length": 113}
+{"episode_index": 130, "tasks": ["Place chocolate pudding into akita black bowl"], "length": 31}
+{"episode_index": 131, "tasks": ["Pick up popcorn from coffee table"], "length": 77}
+{"episode_index": 132, "tasks": ["Place the chocolate pudding on the plate"], "length": 96}
+{"episode_index": 133, "tasks": ["Place down the chocolate pudding into akita black bowl"], "length": 41}
+{"episode_index": 134, "tasks": ["Pick up the bbq sauce from the coffee table"], "length": 61}
+{"episode_index": 135, "tasks": ["Pick up the cream cheese from the coffee table"], "length": 63}
+{"episode_index": 136, "tasks": ["Open the microwave"], "length": 190}
+{"episode_index": 137, "tasks": ["Place frypan on flat stove in cook region"], "length": 197}
+{"episode_index": 138, "tasks": ["Place down popcorn into white storage box placed at right side"], "length": 117}
+{"episode_index": 139, "tasks": ["Place down the white bowl on the coffee table"], "length": 61}
+{"episode_index": 140, "tasks": ["Place frypan on flat stove in cook region"], "length": 197}
+{"episode_index": 141, "tasks": ["Place frypan on wooden cabinet top side"], "length": 108}
+{"episode_index": 142, "tasks": ["Open the short cabinet in middle region"], "length": 141}
+{"episode_index": 143, "tasks": ["Place frypan on wooden cabinet top side"], "length": 108}
+{"episode_index": 144, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 23}
+{"episode_index": 145, "tasks": ["Pick up the wine bottle from dining set group"], "length": 134}
+{"episode_index": 146, "tasks": ["Pick up the white bowl from the coffee table"], "length": 129}
+{"episode_index": 147, "tasks": ["Pick up the plate from coffee table"], "length": 58}
+{"episode_index": 148, "tasks": ["Place the cookies on the plate"], "length": 63}
+{"episode_index": 149, "tasks": ["Pick up the cream cheese from the coffee table"], "length": 63}
+{"episode_index": 150, "tasks": ["Pick up the chocolate pudding from wooden cabinet top side"], "length": 135}
+{"episode_index": 151, "tasks": ["Place down the wine onto coffee table"], "length": 57}
+{"episode_index": 152, "tasks": ["Pour out the tomato sauce onto frypan"], "length": 114}
+{"episode_index": 153, "tasks": ["Pour out the bbq sauce onto frypan"], "length": 95}
+{"episode_index": 154, "tasks": ["Place popcorn into white bowl"], "length": 61}
+{"episode_index": 155, "tasks": ["Place the bbq sauce sauce on the coffee table"], "length": 102}
+{"episode_index": 156, "tasks": ["Pick up the wine bottle from coffee table"], "length": 203}
+{"episode_index": 157, "tasks": ["Place chocolate pudding into akita black bowl"], "length": 31}
+{"episode_index": 158, "tasks": ["Place the cookies on the dining set group"], "length": 50}
+{"episode_index": 159, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 42}
+{"episode_index": 160, "tasks": ["Place the tomato sauce on the coffee table"], "length": 83}
+{"episode_index": 161, "tasks": ["Open the short cabinet middle region"], "length": 138}
+{"episode_index": 162, "tasks": ["Turn on flat stove in cook region"], "length": 113}
+{"episode_index": 163, "tasks": ["Turn on flat stove in cook region"], "length": 113}
+{"episode_index": 164, "tasks": ["Place down the chocolate pudding into akita black bowl"], "length": 41}
+{"episode_index": 165, "tasks": ["Place down the white bowl on the coffee table"], "length": 61}
+{"episode_index": 166, "tasks": ["Pour out the tomato sauce onto the plate"], "length": 46}
+{"episode_index": 167, "tasks": ["Pick up the white yellow mug from coffee table"], "length": 100}
+{"episode_index": 168, "tasks": ["Place the tomato sauce on the coffee table"], "length": 72}
+{"episode_index": 169, "tasks": ["Pick up the bbq sauce from the coffee table"], "length": 61}
+{"episode_index": 170, "tasks": ["Place the bbq sauce sauce on the coffee table"], "length": 102}
+{"episode_index": 171, "tasks": ["Place the cookies on the coffee table"], "length": 27}
+{"episode_index": 172, "tasks": ["Pick up the cream cheese from coffee table"], "length": 139}
+{"episode_index": 173, "tasks": ["Place frypan on wooden cabinet top side"], "length": 108}
+{"episode_index": 174, "tasks": ["Pour out the bbq sauce onto frypan"], "length": 95}
+{"episode_index": 175, "tasks": ["Place down the cookies into basket in contain region"], "length": 39}
+{"episode_index": 176, "tasks": ["Place the chocolate pudding on the plate"], "length": 96}
+{"episode_index": 177, "tasks": ["Pick up frypan from coffee table"], "length": 105}
+{"episode_index": 178, "tasks": ["Place the white bowl into the microwave"], "length": 96}
+{"episode_index": 179, "tasks": ["Pour out the tomato sauce onto the plate"], "length": 46}
+{"episode_index": 180, "tasks": ["Place down the chocolate pudding into the white bowl"], "length": 91}
+{"episode_index": 181, "tasks": ["Pick up the wine bottle from coffee table"], "length": 148}
+{"episode_index": 182, "tasks": ["Pour out wine from the wine bottle onto the plate"], "length": 46}
+{"episode_index": 183, "tasks": ["Place the tomato sauce on the coffee table"], "length": 83}
+{"episode_index": 184, "tasks": ["Place down the white bowl on the coffee table"], "length": 61}
+{"episode_index": 185, "tasks": ["Pour out the contents of wine bottle into white yellow mug"], "length": 142}
+{"episode_index": 186, "tasks": ["Pick the frypan from the coffee table"], "length": 197}
+{"episode_index": 187, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 85}
+{"episode_index": 188, "tasks": ["Pick up butter from coffee table"], "length": 64}
+{"episode_index": 189, "tasks": ["Place the cookies on the plate"], "length": 63}
+{"episode_index": 190, "tasks": ["Pick up chocolate pudding from coffee table"], "length": 63}
+{"episode_index": 191, "tasks": ["Pick up butter from coffee table"], "length": 134}
+{"episode_index": 192, "tasks": ["Place down butter into white storage box placed at left side"], "length": 100}
+{"episode_index": 193, "tasks": ["Open the short cabinet middle region"], "length": 138}
+{"episode_index": 194, "tasks": ["Place the plate on dining set group"], "length": 55}
+{"episode_index": 195, "tasks": ["Pick the frypan from the coffee table"], "length": 197}
+{"episode_index": 196, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 42}
+{"episode_index": 197, "tasks": ["Place down the wine onto coffee table"], "length": 57}
+{"episode_index": 198, "tasks": ["Pick up the wine bottle from coffee table"], "length": 148}
+{"episode_index": 199, "tasks": ["Place down the chocolate pudding into akita black bowl"], "length": 41}
+{"episode_index": 200, "tasks": ["Pick up the chocolate pudding from wooden cabinet top side"], "length": 135}
+{"episode_index": 201, "tasks": ["Pour out the wine from wine bottle into red coffee mug"], "length": 57}
+{"episode_index": 202, "tasks": ["Place down the white bowl on the coffee table"], "length": 61}
+{"episode_index": 203, "tasks": ["Pick up the cookies from the coffee table"], "length": 46}
+{"episode_index": 204, "tasks": ["Place down the butter into the short cabinet in middle region"], "length": 30}
+{"episode_index": 205, "tasks": ["Place frypan on wooden cabinet top side"], "length": 108}
+{"episode_index": 206, "tasks": ["Pour out the tomato sauce onto frypan"], "length": 114}
+{"episode_index": 207, "tasks": ["Place down the cookies into the white bowl"], "length": 75}
+{"episode_index": 208, "tasks": ["Pick up the cookies from the coffee table"], "length": 46}
+{"episode_index": 209, "tasks": ["Place down butter into white storage box placed at left side"], "length": 100}
+{"episode_index": 210, "tasks": ["Place chocolate pudding into akita black bowl"], "length": 31}
+{"episode_index": 211, "tasks": ["Place down the wine onto coffee table"], "length": 57}
+{"episode_index": 212, "tasks": ["Pick up the chocolate pudding from wooden cabinet top side"], "length": 135}
+{"episode_index": 213, "tasks": ["Place cream cheese into white bowl"], "length": 48}
+{"episode_index": 214, "tasks": ["Pick up frypan from coffee table"], "length": 105}
+{"episode_index": 215, "tasks": ["Pick up chocolate pudding from coffee table"], "length": 63}
+{"episode_index": 216, "tasks": ["Place the wine bottle on the coffee table"], "length": 49}
+{"episode_index": 217, "tasks": ["Place down the wine onto coffee table"], "length": 57}
+{"episode_index": 218, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 85}
+{"episode_index": 219, "tasks": ["Pick up the bbq sauce from the coffee table"], "length": 61}
+{"episode_index": 220, "tasks": ["Pick up the chocolate pudding from wooden cabinet top side"], "length": 135}
+{"episode_index": 221, "tasks": ["Pick up the butter from coffee table"], "length": 104}
+{"episode_index": 222, "tasks": ["Place down the chocolate pudding into the white bowl"], "length": 91}
+{"episode_index": 223, "tasks": ["Pick up the wine bottle from dining set group"], "length": 134}
+{"episode_index": 224, "tasks": ["Pour out the tomato sauce onto the plate"], "length": 46}
+{"episode_index": 225, "tasks": ["Pour out wine from the wine bottle onto the plate"], "length": 46}
+{"episode_index": 226, "tasks": ["Place down the butter into the short cabinet in middle region"], "length": 30}
+{"episode_index": 227, "tasks": ["Place the tomato sauce on the coffee table"], "length": 83}
+{"episode_index": 228, "tasks": ["Pick up popcorn from coffee table"], "length": 77}
+{"episode_index": 229, "tasks": ["Place down the butter into the short cabinet in middle region"], "length": 30}
+{"episode_index": 230, "tasks": ["Pick up the chocolate pudding from the coffee table"], "length": 48}
+{"episode_index": 231, "tasks": ["Pick up cream cheese from coffee table"], "length": 58}
+{"episode_index": 232, "tasks": ["Pick up the butter from coffee table"], "length": 104}
+{"episode_index": 233, "tasks": ["Place chocolate pudding into akita black bowl"], "length": 31}
+{"episode_index": 234, "tasks": ["Place the white bowl into the microwave"], "length": 96}
+{"episode_index": 235, "tasks": ["Pick up cream cheese from coffee table"], "length": 57}
+{"episode_index": 236, "tasks": ["Pick up butter from coffee table"], "length": 134}
+{"episode_index": 237, "tasks": ["Place down the white yellow mug into wooden tray in contain region"], "length": 106}
+{"episode_index": 238, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 23}
+{"episode_index": 239, "tasks": ["Place down the chocolate pudding into akita black bowl"], "length": 41}
+{"episode_index": 240, "tasks": ["Pick up the chocolate pudding from wooden cabinet top side"], "length": 135}
+{"episode_index": 241, "tasks": ["Place down cream cheese into white storage box placed at bottom side"], "length": 120}
+{"episode_index": 242, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 85}
+{"episode_index": 243, "tasks": ["Pick up the cookies from the coffee table"], "length": 53}
+{"episode_index": 244, "tasks": ["Place down popcorn into white storage box placed at right side"], "length": 117}
+{"episode_index": 245, "tasks": ["Place frypan on flat stove in cook region"], "length": 197}
+{"episode_index": 246, "tasks": ["Pick the frypan from the coffee table"], "length": 197}
+{"episode_index": 247, "tasks": ["Place the popcorn on dining set group"], "length": 41}
+{"episode_index": 248, "tasks": ["Place frypan on wooden cabinet top side"], "length": 108}
+{"episode_index": 249, "tasks": ["Pick up chocolate pudding from coffee table"], "length": 63}
+{"episode_index": 250, "tasks": ["Pick up chocolate pudding from coffee table"], "length": 63}
+{"episode_index": 251, "tasks": ["Place down the cream cheese into short cabinet middle region"], "length": 81}
+{"episode_index": 252, "tasks": ["Pick up the cookies from dining set group"], "length": 80}
+{"episode_index": 253, "tasks": ["Place down the chocolate pudding into the white bowl"], "length": 91}
+{"episode_index": 254, "tasks": ["Pick up frypan from coffee table"], "length": 162}
+{"episode_index": 255, "tasks": ["Pick up the cookies from the coffee table"], "length": 46}
+{"episode_index": 256, "tasks": ["Pick up the chocolate pudding from wooden cabinet top side"], "length": 135}
+{"episode_index": 257, "tasks": ["Place frypan on wooden cabinet top side"], "length": 108}
+{"episode_index": 258, "tasks": ["Pick up the plate from coffee table"], "length": 58}
+{"episode_index": 259, "tasks": ["Place the cream cheese into the white storage box at top side"], "length": 113}
+{"episode_index": 260, "tasks": ["Pick up the cream cheese from the coffee table"], "length": 63}
+{"episode_index": 261, "tasks": ["Pour out the bbq sauce onto frypan"], "length": 95}
+{"episode_index": 262, "tasks": ["Place butter into akita black bowl"], "length": 67}
+{"episode_index": 263, "tasks": ["Pick up the cookies from dining set group"], "length": 80}
+{"episode_index": 264, "tasks": ["Place down the cookies into the white bowl"], "length": 75}
+{"episode_index": 265, "tasks": ["Place butter into akita black bowl"], "length": 67}
+{"episode_index": 266, "tasks": ["Pick up popcorn from coffee table"], "length": 148}
+{"episode_index": 267, "tasks": ["Pour out wine from the wine bottle onto the plate"], "length": 46}
+{"episode_index": 268, "tasks": ["Place popcorn into white bowl"], "length": 61}
+{"episode_index": 269, "tasks": ["Place down the cream cheese into short cabinet middle region"], "length": 81}
+{"episode_index": 270, "tasks": ["Pick the frypan from the coffee table"], "length": 197}
+{"episode_index": 271, "tasks": ["Pour out the tomato sauce onto the plate"], "length": 46}
+{"episode_index": 272, "tasks": ["Place popcorn into white bowl"], "length": 61}
+{"episode_index": 273, "tasks": ["Place down the white yellow mug into wooden tray in contain region"], "length": 106}
+{"episode_index": 274, "tasks": ["Place down the cookies into basket in contain region"], "length": 39}
+{"episode_index": 275, "tasks": ["Pick up butter from coffee table"], "length": 134}
+{"episode_index": 276, "tasks": ["Place the cream cheese into the white storage box at top side"], "length": 113}
+{"episode_index": 277, "tasks": ["Pour out wine from the wine bottle onto the plate"], "length": 46}
+{"episode_index": 278, "tasks": ["Place the bbq sauce sauce on the coffee table"], "length": 102}
+{"episode_index": 279, "tasks": ["Pick up the wine from coffee table"], "length": 100}
+{"episode_index": 280, "tasks": ["Pick up the wine bottle from dining set group"], "length": 134}
+{"episode_index": 281, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 118}
+{"episode_index": 282, "tasks": ["Pour out wine from the wine bottle onto the plate"], "length": 46}
+{"episode_index": 283, "tasks": ["Place down popcorn into white storage box placed at right side"], "length": 117}
+{"episode_index": 284, "tasks": ["Place the popcorn on the plate"], "length": 119}
+{"episode_index": 285, "tasks": ["Pour out wine from the wine bottle onto the plate"], "length": 46}
+{"episode_index": 286, "tasks": ["Pick up the white bowl from the wooden cabinet at top side"], "length": 95}
+{"episode_index": 287, "tasks": ["Pick up the cookies from the coffee table"], "length": 46}
+{"episode_index": 288, "tasks": ["Pick up frypan from coffee table"], "length": 162}
+{"episode_index": 289, "tasks": ["Place the tomato sauce on the coffee table"], "length": 83}
+{"episode_index": 290, "tasks": ["Place cream cheese into white bowl"], "length": 48}
+{"episode_index": 291, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 23}
+{"episode_index": 292, "tasks": ["Place down the chocolate pudding into akita black bowl"], "length": 41}
+{"episode_index": 293, "tasks": ["Place down the butter into the short cabinet in middle region"], "length": 30}
+{"episode_index": 294, "tasks": ["Open the short cabinet middle region"], "length": 138}
+{"episode_index": 295, "tasks": ["Pick up popcorn from coffee table"], "length": 77}
+{"episode_index": 296, "tasks": ["Place the chocolate pudding on the plate"], "length": 96}
+{"episode_index": 297, "tasks": ["Pick the frypan from the coffee table"], "length": 197}
+{"episode_index": 298, "tasks": ["Pour out wine from the wine bottle onto the plate"], "length": 46}
+{"episode_index": 299, "tasks": ["Place down butter into white storage box placed at left side"], "length": 100}
+{"episode_index": 300, "tasks": ["Place the tomato sauce on the coffee table"], "length": 72}
+{"episode_index": 301, "tasks": ["Pick up the bbq sauce from the coffee table"], "length": 61}
+{"episode_index": 302, "tasks": ["Pick up the chocolate pudding from the coffee table"], "length": 48}
+{"episode_index": 303, "tasks": ["Pick up the wine from coffee table"], "length": 100}
+{"episode_index": 304, "tasks": ["Pick up the popcorn from dining set group"], "length": 98}
+{"episode_index": 305, "tasks": ["Turn on flat stove in cook region"], "length": 113}
+{"episode_index": 306, "tasks": ["Place frypan on flat stove in cook region"], "length": 197}
+{"episode_index": 307, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 118}
+{"episode_index": 308, "tasks": ["Pick up the white bowl from the coffee table"], "length": 129}
+{"episode_index": 309, "tasks": ["Pick up the plate from coffee table"], "length": 58}
+{"episode_index": 310, "tasks": ["Pick up popcorn from coffee table"], "length": 148}
+{"episode_index": 311, "tasks": ["Pour out the wine from wine bottle into red coffee mug"], "length": 57}
+{"episode_index": 312, "tasks": ["Place the white bowl into the microwave"], "length": 96}
+{"episode_index": 313, "tasks": ["Place down popcorn into white storage box placed at right side"], "length": 117}
+{"episode_index": 314, "tasks": ["Place the plate on dining set group"], "length": 55}
+{"episode_index": 315, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 42}
+{"episode_index": 316, "tasks": ["Place cream cheese into white bowl"], "length": 48}
+{"episode_index": 317, "tasks": ["Place frypan on flat stove in cook region"], "length": 197}
+{"episode_index": 318, "tasks": ["Open the microwave"], "length": 190}
+{"episode_index": 319, "tasks": ["Pour out the wine bottle onto the plate"], "length": 87}
+{"episode_index": 320, "tasks": ["Pick up the chocolate pudding from the coffee table"], "length": 48}
+{"episode_index": 321, "tasks": ["Pick up the wine bottle from coffee table"], "length": 148}
+{"episode_index": 322, "tasks": ["Place the bbq sauce sauce on the coffee table"], "length": 102}
+{"episode_index": 323, "tasks": ["Pick up the wine bottle from coffee table"], "length": 203}
+{"episode_index": 324, "tasks": ["Pour out the tomato sauce onto frypan"], "length": 114}
+{"episode_index": 325, "tasks": ["Place the cookies on the dining set group"], "length": 50}
+{"episode_index": 326, "tasks": ["Pick up the plate from coffee table"], "length": 58}
+{"episode_index": 327, "tasks": ["Turn on flat stove in cook region"], "length": 113}
+{"episode_index": 328, "tasks": ["Pour out the tomato sauce onto frypan"], "length": 114}
+{"episode_index": 329, "tasks": ["Place the wine bottle on the coffee table"], "length": 49}
+{"episode_index": 330, "tasks": ["Pick up the popcorn from dining set group"], "length": 98}
+{"episode_index": 331, "tasks": ["Place the popcorn on dining set group"], "length": 41}
+{"episode_index": 332, "tasks": ["Place down the white yellow mug into wooden tray in contain region"], "length": 106}
+{"episode_index": 333, "tasks": ["Pour out the contents of wine bottle into white yellow mug"], "length": 142}
+{"episode_index": 334, "tasks": ["Place the popcorn on the plate"], "length": 119}
+{"episode_index": 335, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 23}
+{"episode_index": 336, "tasks": ["Pick up popcorn from coffee table"], "length": 77}
+{"episode_index": 337, "tasks": ["Place chocolate pudding into akita black bowl"], "length": 31}
+{"episode_index": 338, "tasks": ["Place down the white yellow mug into wooden tray in contain region"], "length": 106}
+{"episode_index": 339, "tasks": ["Place the cream cheese into the white storage box at top side"], "length": 113}
+{"episode_index": 340, "tasks": ["Pick up the white bowl from the coffee table"], "length": 129}
+{"episode_index": 341, "tasks": ["Place frypan on flat stove in cook region"], "length": 197}
+{"episode_index": 342, "tasks": ["Place down cream cheese into white storage box placed at bottom side"], "length": 120}
+{"episode_index": 343, "tasks": ["Pick up butter from coffee table"], "length": 64}
+{"episode_index": 344, "tasks": ["Place the tomato sauce on the coffee table"], "length": 83}
+{"episode_index": 345, "tasks": ["Pour out the tomato sauce onto frypan"], "length": 114}
+{"episode_index": 346, "tasks": ["Place popcorn into white bowl"], "length": 61}
+{"episode_index": 347, "tasks": ["Place butter into akita black bowl"], "length": 67}
+{"episode_index": 348, "tasks": ["Pick the frypan from the coffee table"], "length": 197}
+{"episode_index": 349, "tasks": ["Pick up popcorn from coffee table"], "length": 77}
+{"episode_index": 350, "tasks": ["Open the short cabinet middle region"], "length": 138}
+{"episode_index": 351, "tasks": ["Pick up the cookies from the coffee table"], "length": 46}
+{"episode_index": 352, "tasks": ["Place the chocolate pudding on the plate"], "length": 96}
+{"episode_index": 353, "tasks": ["Place the white bowl into the microwave"], "length": 96}
+{"episode_index": 354, "tasks": ["Place the chocolate pudding on the plate"], "length": 96}
+{"episode_index": 355, "tasks": ["Place the frypan onto the rack"], "length": 277}
+{"episode_index": 356, "tasks": ["Pick up the chocolate pudding from coffee table"], "length": 71}
+{"episode_index": 357, "tasks": ["Pick up the popcorn from dining set group"], "length": 98}
+{"episode_index": 358, "tasks": ["Pick up the wine bottle from coffee table"], "length": 203}
+{"episode_index": 359, "tasks": ["Place down the butter into the short cabinet in middle region"], "length": 30}
+{"episode_index": 360, "tasks": ["Pick up the white yellow mug from coffee table"], "length": 100}
+{"episode_index": 361, "tasks": ["Place the cookies on the dining set group"], "length": 50}
+{"episode_index": 362, "tasks": ["Place frypan on wooden cabinet top side"], "length": 108}
+{"episode_index": 363, "tasks": ["Place down the chocolate pudding into the white bowl"], "length": 91}
+{"episode_index": 364, "tasks": ["Pick up the chocolate pudding from coffee table"], "length": 71}
+{"episode_index": 365, "tasks": ["Place down the cream cheese into short cabinet middle region"], "length": 81}
+{"episode_index": 366, "tasks": ["Place the popcorn on the plate"], "length": 119}
+{"episode_index": 367, "tasks": ["Place the cream cheese into the white storage box at top side"], "length": 113}
+{"episode_index": 368, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 23}
+{"episode_index": 369, "tasks": ["Pick up the chocolate pudding from wooden cabinet top side"], "length": 135}
+{"episode_index": 370, "tasks": ["Place down the cookies into basket in contain region"], "length": 39}
+{"episode_index": 371, "tasks": ["Place down cream cheese into white storage box placed at bottom side"], "length": 120}
+{"episode_index": 372, "tasks": ["Pick up the wine bottle from coffee table"], "length": 148}
+{"episode_index": 373, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 85}
+{"episode_index": 374, "tasks": ["Pick up the cream cheese from coffee table"], "length": 139}
+{"episode_index": 375, "tasks": ["Open the short cabinet middle region"], "length": 138}
+{"episode_index": 376, "tasks": ["Pick up the chocolate pudding from coffee table"], "length": 71}
+{"episode_index": 377, "tasks": ["Place butter into akita black bowl"], "length": 67}
+{"episode_index": 378, "tasks": ["Pick up the cream cheese from coffee table"], "length": 139}
+{"episode_index": 379, "tasks": ["Pick up cream cheese from coffee table"], "length": 57}
+{"episode_index": 380, "tasks": ["Pick up the wine from coffee table"], "length": 100}
+{"episode_index": 381, "tasks": ["Pick up popcorn from coffee table"], "length": 148}
+{"episode_index": 382, "tasks": ["Pick up the cookies from the coffee table"], "length": 53}
+{"episode_index": 383, "tasks": ["Place cream cheese into white bowl"], "length": 48}
+{"episode_index": 384, "tasks": ["Pick up cream cheese from coffee table"], "length": 57}
+{"episode_index": 385, "tasks": ["Pick up the cookies from the coffee table"], "length": 46}
+{"episode_index": 386, "tasks": ["Pick up cream cheese from coffee table"], "length": 57}
+{"episode_index": 387, "tasks": ["Place the popcorn on the plate"], "length": 119}
+{"episode_index": 388, "tasks": ["Pick up the popcorn from dining set group"], "length": 98}
+{"episode_index": 389, "tasks": ["Place cream cheese into white bowl"], "length": 48}
+{"episode_index": 390, "tasks": ["Pick up the chocolate pudding from the coffee table"], "length": 48}
+{"episode_index": 391, "tasks": ["Place the cookies on the plate"], "length": 63}
+{"episode_index": 392, "tasks": ["Open the short cabinet in middle region"], "length": 141}
+{"episode_index": 393, "tasks": ["Pick up the cookies from dining set group"], "length": 80}
+{"episode_index": 394, "tasks": ["Pick the frypan from the coffee table"], "length": 197}
+{"episode_index": 395, "tasks": ["Pick up the cookies from the coffee table"], "length": 46}
+{"episode_index": 396, "tasks": ["Pick the frypan from the coffee table"], "length": 197}
+{"episode_index": 397, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 23}
+{"episode_index": 398, "tasks": ["Place cream cheese into white bowl"], "length": 48}
+{"episode_index": 399, "tasks": ["Place chocolate pudding into akita black bowl"], "length": 31}
+{"episode_index": 400, "tasks": ["Pour out the tomato sauce onto the plate"], "length": 46}
+{"episode_index": 401, "tasks": ["Pick up the plate from coffee table"], "length": 58}
+{"episode_index": 402, "tasks": ["Open the microwave"], "length": 190}
+{"episode_index": 403, "tasks": ["Place the chocolate pudding on the plate"], "length": 96}
+{"episode_index": 404, "tasks": ["Place down the chocolate pudding into the white bowl"], "length": 91}
+{"episode_index": 405, "tasks": ["Place the cookies on the dining set group"], "length": 50}
+{"episode_index": 406, "tasks": ["Place down the chocolate pudding into akita black bowl"], "length": 41}
+{"episode_index": 407, "tasks": ["Place down the wine onto coffee table"], "length": 57}
+{"episode_index": 408, "tasks": ["Place down the butter into the short cabinet in middle region"], "length": 30}
+{"episode_index": 409, "tasks": ["Place the cookies on the dining set group"], "length": 50}
+{"episode_index": 410, "tasks": ["Pour out the tomato sauce onto the plate"], "length": 46}
+{"episode_index": 411, "tasks": ["Pick up frypan from coffee table"], "length": 162}
+{"episode_index": 412, "tasks": ["Pick up the chocolate pudding from the coffee table"], "length": 48}
+{"episode_index": 413, "tasks": ["Place the bbq sauce sauce on the coffee table"], "length": 102}
+{"episode_index": 414, "tasks": ["Pick up popcorn from coffee table"], "length": 77}
+{"episode_index": 415, "tasks": ["Place the cream cheese into the white storage box at top side"], "length": 113}
+{"episode_index": 416, "tasks": ["Place the wine bottle on the coffee table"], "length": 49}
+{"episode_index": 417, "tasks": ["Place down the white bowl on the coffee table"], "length": 61}
+{"episode_index": 418, "tasks": ["Place the cookies on the dining set group"], "length": 50}
+{"episode_index": 419, "tasks": ["Pick up cream cheese from coffee table"], "length": 58}
+{"episode_index": 420, "tasks": ["Place the white bowl into the microwave"], "length": 96}
+{"episode_index": 421, "tasks": ["Place butter into akita black bowl"], "length": 67}
+{"episode_index": 422, "tasks": ["Pick up the butter from coffee table"], "length": 104}
+{"episode_index": 423, "tasks": ["Pick up the cream cheese from coffee table"], "length": 139}
+{"episode_index": 424, "tasks": ["Place down the cookies into basket in contain region"], "length": 39}
+{"episode_index": 425, "tasks": ["Pick up popcorn from coffee table"], "length": 77}
+{"episode_index": 426, "tasks": ["Pick up the cookies from dining set group"], "length": 80}
+{"episode_index": 427, "tasks": ["Pour out the contents of wine bottle into white yellow mug"], "length": 142}
+{"episode_index": 428, "tasks": ["Pour out the tomato sauce onto frypan"], "length": 114}
+{"episode_index": 429, "tasks": ["Place down the cookies into the white bowl"], "length": 75}
+{"episode_index": 430, "tasks": ["Pick up the cookies from the coffee table"], "length": 53}
+{"episode_index": 431, "tasks": ["Pick up the bbq sauce from the coffee table"], "length": 61}
+{"episode_index": 432, "tasks": ["Place the popcorn on dining set group"], "length": 41}
+{"episode_index": 433, "tasks": ["Pick up frypan from coffee table"], "length": 105}
+{"episode_index": 434, "tasks": ["Place the popcorn on the plate"], "length": 119}
+{"episode_index": 435, "tasks": ["Place popcorn into white bowl"], "length": 61}
+{"episode_index": 436, "tasks": ["Pick up the cream cheese from coffee table"], "length": 139}
+{"episode_index": 437, "tasks": ["Place the tomato sauce on the coffee table"], "length": 83}
+{"episode_index": 438, "tasks": ["Place the cream cheese into the white storage box at top side"], "length": 113}
+{"episode_index": 439, "tasks": ["Place the bbq sauce sauce on the coffee table"], "length": 102}
+{"episode_index": 440, "tasks": ["Pick up cream cheese from coffee table"], "length": 58}
+{"episode_index": 441, "tasks": ["Pick up the cookies from dining set group"], "length": 80}
+{"episode_index": 442, "tasks": ["Pick up butter from coffee table"], "length": 64}
+{"episode_index": 443, "tasks": ["Place down the cream cheese into short cabinet middle region"], "length": 81}
+{"episode_index": 444, "tasks": ["Pick up the white bowl from the wooden cabinet at top side"], "length": 95}
+{"episode_index": 445, "tasks": ["Pick up butter from coffee table"], "length": 134}
+{"episode_index": 446, "tasks": ["Place butter into akita black bowl"], "length": 67}
+{"episode_index": 447, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 85}
+{"episode_index": 448, "tasks": ["Place frypan on wooden cabinet top side"], "length": 108}
+{"episode_index": 449, "tasks": ["Place down the wine onto coffee table"], "length": 57}
+{"episode_index": 450, "tasks": ["Place the tomato sauce on the coffee table"], "length": 83}
+{"episode_index": 451, "tasks": ["Pour out the wine from wine bottle into red coffee mug"], "length": 57}
+{"episode_index": 452, "tasks": ["Pick up the white bowl from the wooden cabinet at top side"], "length": 95}
+{"episode_index": 453, "tasks": ["Pick up the white yellow mug from coffee table"], "length": 100}
+{"episode_index": 454, "tasks": ["Place down popcorn into white storage box placed at right side"], "length": 117}
+{"episode_index": 455, "tasks": ["Place cream cheese into white bowl"], "length": 48}
+{"episode_index": 456, "tasks": ["Pick the frypan from the coffee table"], "length": 197}
+{"episode_index": 457, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 118}
+{"episode_index": 458, "tasks": ["Pick up the cream cheese from the coffee table"], "length": 63}
+{"episode_index": 459, "tasks": ["Pick up the bbq sauce from the coffee table"], "length": 61}
+{"episode_index": 460, "tasks": ["Pick up the popcorn from dining set group"], "length": 98}
+{"episode_index": 461, "tasks": ["Pick up the chocolate pudding from wooden cabinet top side"], "length": 135}
+{"episode_index": 462, "tasks": ["Place the bbq sauce sauce on the coffee table"], "length": 102}
+{"episode_index": 463, "tasks": ["Pick up the chocolate pudding from the coffee table"], "length": 48}
+{"episode_index": 464, "tasks": ["Place down the cream cheese into short cabinet middle region"], "length": 81}
+{"episode_index": 465, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 42}
+{"episode_index": 466, "tasks": ["Pick up the cream cheese from coffee table"], "length": 139}
+{"episode_index": 467, "tasks": ["Pour out the wine from wine bottle into red coffee mug"], "length": 57}
+{"episode_index": 468, "tasks": ["Place frypan on flat stove in cook region"], "length": 197}
+{"episode_index": 469, "tasks": ["Pick up the popcorn from dining set group"], "length": 98}
+{"episode_index": 470, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 85}
+{"episode_index": 471, "tasks": ["Pick up the cookies from the coffee table"], "length": 53}
+{"episode_index": 472, "tasks": ["Place down the white yellow mug into wooden tray in contain region"], "length": 106}
+{"episode_index": 473, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 42}
+{"episode_index": 474, "tasks": ["Pour out wine from the wine bottle onto the plate"], "length": 46}
+{"episode_index": 475, "tasks": ["Pick up the white yellow mug from coffee table"], "length": 100}
+{"episode_index": 476, "tasks": ["Place down the wine onto coffee table"], "length": 57}
+{"episode_index": 477, "tasks": ["Place the popcorn on the plate"], "length": 119}
+{"episode_index": 478, "tasks": ["Place down the cookies into the white bowl"], "length": 75}
+{"episode_index": 479, "tasks": ["Place the cookies on the coffee table"], "length": 27}
+{"episode_index": 480, "tasks": ["Place the cookies on the coffee table"], "length": 27}
+{"episode_index": 481, "tasks": ["Place down the white bowl on the coffee table"], "length": 61}
+{"episode_index": 482, "tasks": ["Pick up chocolate pudding from coffee table"], "length": 63}
+{"episode_index": 483, "tasks": ["Place the bbq sauce sauce on the coffee table"], "length": 102}
+{"episode_index": 484, "tasks": ["Place down popcorn into white storage box placed at right side"], "length": 117}
+{"episode_index": 485, "tasks": ["Pour out the wine from wine bottle into red coffee mug"], "length": 57}
+{"episode_index": 486, "tasks": ["Pour out the wine from wine bottle into red coffee mug"], "length": 57}
+{"episode_index": 487, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 85}
+{"episode_index": 488, "tasks": ["Place the cookies on the coffee table"], "length": 27}
+{"episode_index": 489, "tasks": ["Pick up the white yellow mug from coffee table"], "length": 100}
+{"episode_index": 490, "tasks": ["Pick up cream cheese from coffee table"], "length": 58}
+{"episode_index": 491, "tasks": ["Pick up the cookies from dining set group"], "length": 80}
+{"episode_index": 492, "tasks": ["Pick up butter from coffee table"], "length": 134}
+{"episode_index": 493, "tasks": ["Place down the white yellow mug into wooden tray in contain region"], "length": 106}
+{"episode_index": 494, "tasks": ["Place the popcorn on dining set group"], "length": 41}
+{"episode_index": 495, "tasks": ["Place down cream cheese into white storage box placed at bottom side"], "length": 120}
+{"episode_index": 496, "tasks": ["Place popcorn into white bowl"], "length": 61}
+{"episode_index": 497, "tasks": ["Place down butter into white storage box placed at left side"], "length": 100}
+{"episode_index": 498, "tasks": ["Pick up the wine bottle from coffee table"], "length": 148}
+{"episode_index": 499, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 23}
+{"episode_index": 500, "tasks": ["Place the plate on dining set group"], "length": 55}
+{"episode_index": 501, "tasks": ["Place the frypan onto the rack"], "length": 277}
+{"episode_index": 502, "tasks": ["Place down the wine onto coffee table"], "length": 57}
+{"episode_index": 503, "tasks": ["Place cream cheese into white bowl"], "length": 48}
+{"episode_index": 504, "tasks": ["Place the plate on dining set group"], "length": 55}
+{"episode_index": 505, "tasks": ["Open the short cabinet in middle region"], "length": 141}
+{"episode_index": 506, "tasks": ["Place the plate on dining set group"], "length": 55}
+{"episode_index": 507, "tasks": ["Place down butter into white storage box placed at left side"], "length": 100}
+{"episode_index": 508, "tasks": ["Open the short cabinet in middle region"], "length": 141}
+{"episode_index": 509, "tasks": ["Pick up the chocolate pudding from coffee table"], "length": 71}
+{"episode_index": 510, "tasks": ["Place down the chocolate pudding into the white bowl"], "length": 91}
+{"episode_index": 511, "tasks": ["Pour out the wine bottle onto the plate"], "length": 87}
+{"episode_index": 512, "tasks": ["Place popcorn into white bowl"], "length": 61}
+{"episode_index": 513, "tasks": ["Place the chocolate pudding on the plate"], "length": 96}
+{"episode_index": 514, "tasks": ["Pick up the cream cheese from the coffee table"], "length": 63}
+{"episode_index": 515, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 23}
+{"episode_index": 516, "tasks": ["Pick up the wine bottle from coffee table"], "length": 148}
+{"episode_index": 517, "tasks": ["Pick up the wine from coffee table"], "length": 100}
+{"episode_index": 518, "tasks": ["Place the chocolate pudding on the plate"], "length": 96}
+{"episode_index": 519, "tasks": ["Pick up frypan from coffee table"], "length": 105}
+{"episode_index": 520, "tasks": ["Pour out the tomato sauce onto frypan"], "length": 114}
+{"episode_index": 521, "tasks": ["Pick up chocolate pudding from coffee table"], "length": 63}
+{"episode_index": 522, "tasks": ["Pick up the popcorn from dining set group"], "length": 98}
+{"episode_index": 523, "tasks": ["Place the plate on dining set group"], "length": 55}
+{"episode_index": 524, "tasks": ["Place down the cookies into the white bowl"], "length": 75}
+{"episode_index": 525, "tasks": ["Pick up the white bowl from the wooden cabinet at top side"], "length": 95}
+{"episode_index": 526, "tasks": ["Place down the butter into the short cabinet in middle region"], "length": 30}
+{"episode_index": 527, "tasks": ["Place the wine bottle on the coffee table"], "length": 49}
+{"episode_index": 528, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 118}
+{"episode_index": 529, "tasks": ["Pick up the wine from coffee table"], "length": 100}
+{"episode_index": 530, "tasks": ["Place frypan on wooden cabinet top side"], "length": 108}
+{"episode_index": 531, "tasks": ["Place the chocolate pudding on the plate"], "length": 96}
+{"episode_index": 532, "tasks": ["Pick up the wine bottle from coffee table"], "length": 203}
+{"episode_index": 533, "tasks": ["Pick up the wine bottle from dining set group"], "length": 134}
+{"episode_index": 534, "tasks": ["Pick up the wine from coffee table"], "length": 100}
+{"episode_index": 535, "tasks": ["Turn on flat stove in cook region"], "length": 113}
+{"episode_index": 536, "tasks": ["Place frypan on flat stove in cook region"], "length": 197}
+{"episode_index": 537, "tasks": ["Pick up the wine bottle from coffee table"], "length": 148}
+{"episode_index": 538, "tasks": ["Place down the white yellow mug into wooden tray in contain region"], "length": 106}
+{"episode_index": 539, "tasks": ["Pour out the bbq sauce onto frypan"], "length": 95}
+{"episode_index": 540, "tasks": ["Pick up frypan from coffee table"], "length": 162}
+{"episode_index": 541, "tasks": ["Place butter into akita black bowl"], "length": 67}
+{"episode_index": 542, "tasks": ["Place down popcorn into white storage box placed at right side"], "length": 117}
+{"episode_index": 543, "tasks": ["Pick up the white bowl from the coffee table"], "length": 129}
+{"episode_index": 544, "tasks": ["Place the cookies on the dining set group"], "length": 50}
+{"episode_index": 545, "tasks": ["Place the cookies on the plate"], "length": 63}
+{"episode_index": 546, "tasks": ["Pick up the bbq sauce from the coffee table"], "length": 61}
+{"episode_index": 547, "tasks": ["Pour out the bbq sauce onto frypan"], "length": 95}
+{"episode_index": 548, "tasks": ["Place the bbq sauce sauce on the coffee table"], "length": 102}
+{"episode_index": 549, "tasks": ["Pick up the plate from coffee table"], "length": 58}
+{"episode_index": 550, "tasks": ["Pick up the chocolate pudding from the coffee table"], "length": 48}
+{"episode_index": 551, "tasks": ["Place down the chocolate pudding into the white bowl"], "length": 91}
+{"episode_index": 552, "tasks": ["Place down the white bowl on the coffee table"], "length": 61}
+{"episode_index": 553, "tasks": ["Place down the butter into the short cabinet in middle region"], "length": 30}
+{"episode_index": 554, "tasks": ["Open the microwave"], "length": 190}
+{"episode_index": 555, "tasks": ["Place cream cheese into white bowl"], "length": 48}
+{"episode_index": 556, "tasks": ["Pick up frypan from coffee table"], "length": 162}
+{"episode_index": 557, "tasks": ["Open the microwave"], "length": 190}
+{"episode_index": 558, "tasks": ["Place down the chocolate pudding into the white bowl"], "length": 91}
+{"episode_index": 559, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 42}
+{"episode_index": 560, "tasks": ["Place the white bowl into the microwave"], "length": 96}
+{"episode_index": 561, "tasks": ["Place the cookies on the coffee table"], "length": 27}
+{"episode_index": 562, "tasks": ["Place the popcorn on dining set group"], "length": 41}
+{"episode_index": 563, "tasks": ["Pick up the popcorn from dining set group"], "length": 98}
+{"episode_index": 564, "tasks": ["Place the popcorn on the plate"], "length": 119}
+{"episode_index": 565, "tasks": ["Pour out the wine from wine bottle into red coffee mug"], "length": 57}
+{"episode_index": 566, "tasks": ["Place down the cookies into basket in contain region"], "length": 39}
+{"episode_index": 567, "tasks": ["Pick up the white bowl from the coffee table"], "length": 129}
+{"episode_index": 568, "tasks": ["Place frypan on wooden cabinet top side"], "length": 108}
+{"episode_index": 569, "tasks": ["Place the white bowl into the microwave"], "length": 96}
+{"episode_index": 570, "tasks": ["Pick up the wine bottle from coffee table"], "length": 203}
+{"episode_index": 571, "tasks": ["Place down the cream cheese into short cabinet middle region"], "length": 81}
+{"episode_index": 572, "tasks": ["Pick up frypan from coffee table"], "length": 162}
+{"episode_index": 573, "tasks": ["Place down the chocolate pudding into the white bowl"], "length": 91}
+{"episode_index": 574, "tasks": ["Pick up butter from coffee table"], "length": 134}
+{"episode_index": 575, "tasks": ["Place down the cookies into the white bowl"], "length": 75}
+{"episode_index": 576, "tasks": ["Place butter into akita black bowl"], "length": 67}
+{"episode_index": 577, "tasks": ["Place down the white bowl on the coffee table"], "length": 61}
+{"episode_index": 578, "tasks": ["Pick up the cream cheese from coffee table"], "length": 139}
+{"episode_index": 579, "tasks": ["Place the frypan onto the rack"], "length": 277}
+{"episode_index": 580, "tasks": ["Place the cream cheese into the white storage box at top side"], "length": 113}
+{"episode_index": 581, "tasks": ["Place frypan on flat stove in cook region"], "length": 197}
+{"episode_index": 582, "tasks": ["Place down butter into white storage box placed at left side"], "length": 100}
+{"episode_index": 583, "tasks": ["Place the popcorn on dining set group"], "length": 41}
+{"episode_index": 584, "tasks": ["Place the popcorn on dining set group"], "length": 41}
+{"episode_index": 585, "tasks": ["Place the wine bottle on the coffee table"], "length": 49}
+{"episode_index": 586, "tasks": ["Place down the wine onto coffee table"], "length": 57}
+{"episode_index": 587, "tasks": ["Pick up frypan from coffee table"], "length": 162}
+{"episode_index": 588, "tasks": ["Place down the chocolate pudding into the white bowl"], "length": 91}
+{"episode_index": 589, "tasks": ["Pick up the plate from coffee table"], "length": 58}
+{"episode_index": 590, "tasks": ["Place frypan on flat stove in cook region"], "length": 197}
+{"episode_index": 591, "tasks": ["Pour out the tomato sauce onto the plate"], "length": 46}
+{"episode_index": 592, "tasks": ["Pick up the chocolate pudding from coffee table"], "length": 71}
+{"episode_index": 593, "tasks": ["Pick up frypan from coffee table"], "length": 162}
+{"episode_index": 594, "tasks": ["Pick up popcorn from coffee table"], "length": 148}
+{"episode_index": 595, "tasks": ["Pick up the butter from coffee table"], "length": 104}
+{"episode_index": 596, "tasks": ["Open the short cabinet middle region"], "length": 138}
+{"episode_index": 597, "tasks": ["Pick the frypan from the coffee table"], "length": 197}
+{"episode_index": 598, "tasks": ["Place the frypan onto the rack"], "length": 277}
+{"episode_index": 599, "tasks": ["Pick up the bbq sauce from the coffee table"], "length": 61}
+{"episode_index": 600, "tasks": ["Pick up cream cheese from coffee table"], "length": 58}
+{"episode_index": 601, "tasks": ["Place the tomato sauce on the coffee table"], "length": 83}
+{"episode_index": 602, "tasks": ["Pick up frypan from coffee table"], "length": 105}
+{"episode_index": 603, "tasks": ["Place down the butter into the short cabinet in middle region"], "length": 30}
+{"episode_index": 604, "tasks": ["Pour out the tomato sauce onto the plate"], "length": 46}
+{"episode_index": 605, "tasks": ["Place popcorn into white bowl"], "length": 61}
+{"episode_index": 606, "tasks": ["Place the tomato sauce on the coffee table"], "length": 72}
+{"episode_index": 607, "tasks": ["Pick up the cookies from the coffee table"], "length": 53}
+{"episode_index": 608, "tasks": ["Pick up butter from coffee table"], "length": 134}
+{"episode_index": 609, "tasks": ["Pour out wine from the wine bottle onto the plate"], "length": 46}
+{"episode_index": 610, "tasks": ["Pick up the plate from coffee table"], "length": 58}
+{"episode_index": 611, "tasks": ["Place the popcorn on the plate"], "length": 119}
+{"episode_index": 612, "tasks": ["Pick up the white bowl from the coffee table"], "length": 129}
+{"episode_index": 613, "tasks": ["Pour out the contents of wine bottle into white yellow mug"], "length": 142}
+{"episode_index": 614, "tasks": ["Pour out the contents of wine bottle into white yellow mug"], "length": 142}
+{"episode_index": 615, "tasks": ["Place down the cream cheese into short cabinet middle region"], "length": 81}
+{"episode_index": 616, "tasks": ["Pick up the butter from coffee table"], "length": 104}
+{"episode_index": 617, "tasks": ["Pick up frypan from coffee table"], "length": 105}
+{"episode_index": 618, "tasks": ["Place the cookies on the coffee table"], "length": 27}
+{"episode_index": 619, "tasks": ["Pick up popcorn from coffee table"], "length": 148}
+{"episode_index": 620, "tasks": ["Place the tomato sauce on the coffee table"], "length": 72}
+{"episode_index": 621, "tasks": ["Place the popcorn on dining set group"], "length": 41}
+{"episode_index": 622, "tasks": ["Place the cookies on the coffee table"], "length": 27}
+{"episode_index": 623, "tasks": ["Pick up chocolate pudding from coffee table"], "length": 63}
+{"episode_index": 624, "tasks": ["Open the microwave"], "length": 190}
+{"episode_index": 625, "tasks": ["Pick up the cookies from the coffee table"], "length": 53}
+{"episode_index": 626, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 23}
+{"episode_index": 627, "tasks": ["Pick up frypan from coffee table"], "length": 105}
+{"episode_index": 628, "tasks": ["Pick up the butter from coffee table"], "length": 104}
+{"episode_index": 629, "tasks": ["Place the bbq sauce sauce on the coffee table"], "length": 102}
+{"episode_index": 630, "tasks": ["Pick up the cream cheese from the coffee table"], "length": 63}
+{"episode_index": 631, "tasks": ["Open the short cabinet in middle region"], "length": 141}
+{"episode_index": 632, "tasks": ["Place down the butter into the short cabinet in middle region"], "length": 30}
+{"episode_index": 633, "tasks": ["Place down the cookies into basket in contain region"], "length": 39}
+{"episode_index": 634, "tasks": ["Place the cookies on the dining set group"], "length": 50}
+{"episode_index": 635, "tasks": ["Place down the cookies into basket in contain region"], "length": 39}
+{"episode_index": 636, "tasks": ["Place the bbq sauce sauce on the coffee table"], "length": 102}
+{"episode_index": 637, "tasks": ["Pick up the wine bottle from coffee table"], "length": 203}
+{"episode_index": 638, "tasks": ["Place down the white bowl on the coffee table"], "length": 61}
+{"episode_index": 639, "tasks": ["Place down the cream cheese into short cabinet middle region"], "length": 81}
+{"episode_index": 640, "tasks": ["Pour out the tomato sauce onto frypan"], "length": 114}
+{"episode_index": 641, "tasks": ["Open the short cabinet middle region"], "length": 138}
+{"episode_index": 642, "tasks": ["Place popcorn into white bowl"], "length": 61}
+{"episode_index": 643, "tasks": ["Place the white bowl into the microwave"], "length": 96}
+{"episode_index": 644, "tasks": ["Pick up the cookies from dining set group"], "length": 80}
+{"episode_index": 645, "tasks": ["Pour out the wine bottle onto the plate"], "length": 87}
+{"episode_index": 646, "tasks": ["Pick up the chocolate pudding from coffee table"], "length": 71}
+{"episode_index": 647, "tasks": ["Pour out the bbq sauce onto frypan"], "length": 95}
+{"episode_index": 648, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 42}
+{"episode_index": 649, "tasks": ["Place the cookies on the coffee table"], "length": 27}
+{"episode_index": 650, "tasks": ["Pick up the popcorn from dining set group"], "length": 98}
+{"episode_index": 651, "tasks": ["Place down the chocolate pudding into akita black bowl"], "length": 41}
+{"episode_index": 652, "tasks": ["Pick up the white bowl from the coffee table"], "length": 129}
+{"episode_index": 653, "tasks": ["Place the popcorn on the plate"], "length": 119}
+{"episode_index": 654, "tasks": ["Pour out the wine bottle onto the plate"], "length": 87}
+{"episode_index": 655, "tasks": ["Place down the white yellow mug into wooden tray in contain region"], "length": 106}
+{"episode_index": 656, "tasks": ["Place chocolate pudding into akita black bowl"], "length": 31}
+{"episode_index": 657, "tasks": ["Open the short cabinet in middle region"], "length": 141}
+{"episode_index": 658, "tasks": ["Place down the white yellow mug into wooden tray in contain region"], "length": 106}
+{"episode_index": 659, "tasks": ["Pick up the chocolate pudding from wooden cabinet top side"], "length": 135}
+{"episode_index": 660, "tasks": ["Pick up the cookies from the coffee table"], "length": 53}
+{"episode_index": 661, "tasks": ["Place down cream cheese into white storage box placed at bottom side"], "length": 120}
+{"episode_index": 662, "tasks": ["Pour out the bbq sauce onto frypan"], "length": 95}
+{"episode_index": 663, "tasks": ["Pick up butter from coffee table"], "length": 64}
+{"episode_index": 664, "tasks": ["Pick up the white bowl from the wooden cabinet at top side"], "length": 95}
+{"episode_index": 665, "tasks": ["Pick up the cream cheese from coffee table"], "length": 139}
+{"episode_index": 666, "tasks": ["Pick up the cookies from dining set group"], "length": 80}
+{"episode_index": 667, "tasks": ["Turn on flat stove in cook region"], "length": 113}
+{"episode_index": 668, "tasks": ["Pick up the chocolate pudding from coffee table"], "length": 71}
+{"episode_index": 669, "tasks": ["Pick up popcorn from coffee table"], "length": 148}
+{"episode_index": 670, "tasks": ["Pick up the cream cheese from coffee table"], "length": 139}
+{"episode_index": 671, "tasks": ["Pick the frypan from the coffee table"], "length": 197}
+{"episode_index": 672, "tasks": ["Place down cream cheese into white storage box placed at bottom side"], "length": 120}
+{"episode_index": 673, "tasks": ["Place popcorn into white bowl"], "length": 61}
+{"episode_index": 674, "tasks": ["Pick up the wine bottle from coffee table"], "length": 203}
+{"episode_index": 675, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 118}
+{"episode_index": 676, "tasks": ["Pour out the tomato sauce onto frypan"], "length": 114}
+{"episode_index": 677, "tasks": ["Place the popcorn on the plate"], "length": 119}
+{"episode_index": 678, "tasks": ["Place the cookies on the coffee table"], "length": 27}
+{"episode_index": 679, "tasks": ["Pour out the bbq sauce onto frypan"], "length": 95}
+{"episode_index": 680, "tasks": ["Pick up frypan from coffee table"], "length": 162}
+{"episode_index": 681, "tasks": ["Pick up the cookies from the coffee table"], "length": 46}
+{"episode_index": 682, "tasks": ["Pick up butter from coffee table"], "length": 64}
+{"episode_index": 683, "tasks": ["Place down the cookies into basket in contain region"], "length": 39}
+{"episode_index": 684, "tasks": ["Pick up cream cheese from coffee table"], "length": 58}
+{"episode_index": 685, "tasks": ["Pick up the butter from coffee table"], "length": 104}
+{"episode_index": 686, "tasks": ["Place the wine bottle on the coffee table"], "length": 49}
+{"episode_index": 687, "tasks": ["Pick up frypan from coffee table"], "length": 105}
+{"episode_index": 688, "tasks": ["Pour out wine from the wine bottle onto the plate"], "length": 46}
+{"episode_index": 689, "tasks": ["Place down popcorn into white storage box placed at right side"], "length": 117}
+{"episode_index": 690, "tasks": ["Pick up the cookies from the coffee table"], "length": 53}
+{"episode_index": 691, "tasks": ["Pick up cream cheese from coffee table"], "length": 57}
+{"episode_index": 692, "tasks": ["Pick up chocolate pudding from coffee table"], "length": 63}
+{"episode_index": 693, "tasks": ["Place down the cookies into the white bowl"], "length": 75}
+{"episode_index": 694, "tasks": ["Place the white bowl into the microwave"], "length": 96}
+{"episode_index": 695, "tasks": ["Place the cream cheese into the white storage box at top side"], "length": 113}
+{"episode_index": 696, "tasks": ["Pick up popcorn from coffee table"], "length": 148}
+{"episode_index": 697, "tasks": ["Pour out the tomato sauce onto frypan"], "length": 114}
+{"episode_index": 698, "tasks": ["Place frypan on wooden cabinet top side"], "length": 108}
+{"episode_index": 699, "tasks": ["Pick up the cream cheese from coffee table"], "length": 139}
+{"episode_index": 700, "tasks": ["Pick up the butter from coffee table"], "length": 104}
+{"episode_index": 701, "tasks": ["Place down butter into white storage box placed at left side"], "length": 100}
+{"episode_index": 702, "tasks": ["Pick up the cookies from the coffee table"], "length": 46}
+{"episode_index": 703, "tasks": ["Open the short cabinet middle region"], "length": 138}
+{"episode_index": 704, "tasks": ["Place the popcorn on dining set group"], "length": 41}
+{"episode_index": 705, "tasks": ["Pour out the wine bottle onto the plate"], "length": 87}
+{"episode_index": 706, "tasks": ["Open the microwave"], "length": 190}
+{"episode_index": 707, "tasks": ["Pick up the chocolate pudding from wooden cabinet top side"], "length": 135}
+{"episode_index": 708, "tasks": ["Place down butter into white storage box placed at left side"], "length": 100}
+{"episode_index": 709, "tasks": ["Pick up the white yellow mug from coffee table"], "length": 100}
+{"episode_index": 710, "tasks": ["Place the cookies on the dining set group"], "length": 50}
+{"episode_index": 711, "tasks": ["Pick up the bbq sauce from the coffee table"], "length": 61}
+{"episode_index": 712, "tasks": ["Place the popcorn on dining set group"], "length": 41}
+{"episode_index": 713, "tasks": ["Pour out the contents of wine bottle into white yellow mug"], "length": 142}
+{"episode_index": 714, "tasks": ["Place the tomato sauce on the coffee table"], "length": 72}
+{"episode_index": 715, "tasks": ["Pick up the wine bottle from dining set group"], "length": 134}
+{"episode_index": 716, "tasks": ["Place down the white yellow mug into wooden tray in contain region"], "length": 106}
+{"episode_index": 717, "tasks": ["Pick up the white bowl from the coffee table"], "length": 129}
+{"episode_index": 718, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 118}
+{"episode_index": 719, "tasks": ["Place the wine bottle on the coffee table"], "length": 49}
+{"episode_index": 720, "tasks": ["Pick up the cookies from dining set group"], "length": 80}
+{"episode_index": 721, "tasks": ["Open the short cabinet middle region"], "length": 138}
+{"episode_index": 722, "tasks": ["Pick up butter from coffee table"], "length": 64}
+{"episode_index": 723, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 85}
+{"episode_index": 724, "tasks": ["Pick up the wine from coffee table"], "length": 100}
+{"episode_index": 725, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 23}
+{"episode_index": 726, "tasks": ["Pick up the chocolate pudding from the coffee table"], "length": 48}
+{"episode_index": 727, "tasks": ["Place the cookies on the plate"], "length": 63}
+{"episode_index": 728, "tasks": ["Pick up frypan from coffee table"], "length": 105}
+{"episode_index": 729, "tasks": ["Pick up the wine bottle from dining set group"], "length": 134}
+{"episode_index": 730, "tasks": ["Pick up frypan from coffee table"], "length": 162}
+{"episode_index": 731, "tasks": ["Place the tomato sauce on the coffee table"], "length": 83}
+{"episode_index": 732, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 23}
+{"episode_index": 733, "tasks": ["Pick up the cream cheese from coffee table"], "length": 139}
+{"episode_index": 734, "tasks": ["Pour out the wine bottle onto the plate"], "length": 87}
+{"episode_index": 735, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 23}
+{"episode_index": 736, "tasks": ["Place the frypan onto the rack"], "length": 277}
+{"episode_index": 737, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 118}
+{"episode_index": 738, "tasks": ["Pour out the wine from wine bottle into red coffee mug"], "length": 57}
+{"episode_index": 739, "tasks": ["Place the tomato sauce on the coffee table"], "length": 83}
+{"episode_index": 740, "tasks": ["Place chocolate pudding into akita black bowl"], "length": 31}
+{"episode_index": 741, "tasks": ["Place the white bowl into the microwave"], "length": 96}
+{"episode_index": 742, "tasks": ["Place down popcorn into white storage box placed at right side"], "length": 117}
+{"episode_index": 743, "tasks": ["Place chocolate pudding into akita black bowl"], "length": 31}
+{"episode_index": 744, "tasks": ["Pick up the wine from coffee table"], "length": 100}
+{"episode_index": 745, "tasks": ["Place down cream cheese into white storage box placed at bottom side"], "length": 120}
+{"episode_index": 746, "tasks": ["Pick up the plate from coffee table"], "length": 58}
+{"episode_index": 747, "tasks": ["Open the microwave"], "length": 190}
+{"episode_index": 748, "tasks": ["Pick up butter from coffee table"], "length": 64}
+{"episode_index": 749, "tasks": ["Pick up the wine from coffee table"], "length": 100}
+{"episode_index": 750, "tasks": ["Pick up the butter from coffee table"], "length": 104}
+{"episode_index": 751, "tasks": ["Pour out the tomato sauce onto the plate"], "length": 46}
+{"episode_index": 752, "tasks": ["Place down the chocolate pudding into akita black bowl"], "length": 41}
+{"episode_index": 753, "tasks": ["Place down popcorn into white storage box placed at right side"], "length": 117}
+{"episode_index": 754, "tasks": ["Pour out the wine bottle onto the plate"], "length": 87}
+{"episode_index": 755, "tasks": ["Pour out the wine bottle onto the plate"], "length": 87}
+{"episode_index": 756, "tasks": ["Pour out the wine from wine bottle into red coffee mug"], "length": 57}
+{"episode_index": 757, "tasks": ["Pick up the cookies from the coffee table"], "length": 53}
+{"episode_index": 758, "tasks": ["Place the white bowl into the microwave"], "length": 96}
+{"episode_index": 759, "tasks": ["Place the frypan onto the rack"], "length": 277}
+{"episode_index": 760, "tasks": ["Place the tomato sauce on the coffee table"], "length": 72}
+{"episode_index": 761, "tasks": ["Pick up the white bowl from the wooden cabinet at top side"], "length": 95}
+{"episode_index": 762, "tasks": ["Pick up the cream cheese from the coffee table"], "length": 63}
+{"episode_index": 763, "tasks": ["Pick up cream cheese from coffee table"], "length": 57}
+{"episode_index": 764, "tasks": ["Pick up the cookies from the coffee table"], "length": 46}
+{"episode_index": 765, "tasks": ["Pick up the chocolate pudding from the coffee table"], "length": 48}
+{"episode_index": 766, "tasks": ["Place the tomato sauce on the coffee table"], "length": 72}
+{"episode_index": 767, "tasks": ["Pick up the wine bottle from coffee table"], "length": 203}
+{"episode_index": 768, "tasks": ["Pick up the chocolate pudding from wooden cabinet top side"], "length": 135}
+{"episode_index": 769, "tasks": ["Pick up popcorn from coffee table"], "length": 148}
+{"episode_index": 770, "tasks": ["Pick up the wine bottle from coffee table"], "length": 203}
+{"episode_index": 771, "tasks": ["Pick up the cream cheese from the coffee table"], "length": 63}
+{"episode_index": 772, "tasks": ["Pick up popcorn from coffee table"], "length": 77}
+{"episode_index": 773, "tasks": ["Place the tomato sauce on the coffee table"], "length": 72}
+{"episode_index": 774, "tasks": ["Place down the cream cheese into short cabinet middle region"], "length": 81}
+{"episode_index": 775, "tasks": ["Pick up popcorn from coffee table"], "length": 77}
+{"episode_index": 776, "tasks": ["Open the microwave"], "length": 190}
+{"episode_index": 777, "tasks": ["Pick up cream cheese from coffee table"], "length": 58}
+{"episode_index": 778, "tasks": ["Pick up cream cheese from coffee table"], "length": 58}
+{"episode_index": 779, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 42}
+{"episode_index": 780, "tasks": ["Place the plate on dining set group"], "length": 55}
+{"episode_index": 781, "tasks": ["Pick up the cream cheese from the coffee table"], "length": 63}
+{"episode_index": 782, "tasks": ["Place down popcorn into white storage box placed at right side"], "length": 117}
+{"episode_index": 783, "tasks": ["Place the popcorn on the plate"], "length": 119}
+{"episode_index": 784, "tasks": ["Place the popcorn on dining set group"], "length": 41}
+{"episode_index": 785, "tasks": ["Pick up butter from coffee table"], "length": 64}
+{"episode_index": 786, "tasks": ["Pick up the white bowl from the coffee table"], "length": 129}
+{"episode_index": 787, "tasks": ["Place the plate on dining set group"], "length": 55}
+{"episode_index": 788, "tasks": ["Place the cookies on the dining set group"], "length": 50}
+{"episode_index": 789, "tasks": ["Pick up cream cheese from coffee table"], "length": 58}
+{"episode_index": 790, "tasks": ["Pick up the white yellow mug from coffee table"], "length": 100}
+{"episode_index": 791, "tasks": ["Place the cookies on the plate"], "length": 63}
+{"episode_index": 792, "tasks": ["Pick up chocolate pudding from coffee table"], "length": 63}
+{"episode_index": 793, "tasks": ["Place the cookies on the coffee table"], "length": 27}
+{"episode_index": 794, "tasks": ["Place the tomato sauce on the coffee table"], "length": 83}
+{"episode_index": 795, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 118}
+{"episode_index": 796, "tasks": ["Turn on flat stove in cook region"], "length": 113}
+{"episode_index": 797, "tasks": ["Pick up the bbq sauce from the coffee table"], "length": 61}
+{"episode_index": 798, "tasks": ["Pour out the tomato sauce onto the plate"], "length": 46}
+{"episode_index": 799, "tasks": ["Pour out the contents of wine bottle into white yellow mug"], "length": 142}
+{"episode_index": 800, "tasks": ["Place the cookies on the dining set group"], "length": 50}
+{"episode_index": 801, "tasks": ["Pick up butter from coffee table"], "length": 64}
+{"episode_index": 802, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 42}
+{"episode_index": 803, "tasks": ["Place cream cheese into white bowl"], "length": 48}
+{"episode_index": 804, "tasks": ["Place down popcorn into white storage box placed at right side"], "length": 117}
+{"episode_index": 805, "tasks": ["Pick up frypan from coffee table"], "length": 162}
+{"episode_index": 806, "tasks": ["Place down cream cheese into white storage box placed at bottom side"], "length": 120}
+{"episode_index": 807, "tasks": ["Pick up the white bowl from the coffee table"], "length": 129}
+{"episode_index": 808, "tasks": ["Pick up the wine bottle from coffee table"], "length": 203}
+{"episode_index": 809, "tasks": ["Pour out the bbq sauce onto frypan"], "length": 95}
+{"episode_index": 810, "tasks": ["Place the bbq sauce sauce on the coffee table"], "length": 102}
+{"episode_index": 811, "tasks": ["Open the short cabinet in middle region"], "length": 141}
+{"episode_index": 812, "tasks": ["Pick up the wine bottle from dining set group"], "length": 134}
+{"episode_index": 813, "tasks": ["Place down the white yellow mug into wooden tray in contain region"], "length": 106}
+{"episode_index": 814, "tasks": ["Pick up the chocolate pudding from the coffee table"], "length": 48}
+{"episode_index": 815, "tasks": ["Place frypan on wooden cabinet top side"], "length": 108}
+{"episode_index": 816, "tasks": ["Place frypan on flat stove in cook region"], "length": 197}
+{"episode_index": 817, "tasks": ["Open the microwave"], "length": 190}
+{"episode_index": 818, "tasks": ["Pick up the wine bottle from coffee table"], "length": 148}
+{"episode_index": 819, "tasks": ["Pick up the chocolate pudding from coffee table"], "length": 71}
+{"episode_index": 820, "tasks": ["Pick up the cream cheese from the coffee table"], "length": 63}
+{"episode_index": 821, "tasks": ["Pick up butter from coffee table"], "length": 64}
+{"episode_index": 822, "tasks": ["Place down the cream cheese into short cabinet middle region"], "length": 81}
+{"episode_index": 823, "tasks": ["Place the frypan onto the rack"], "length": 277}
+{"episode_index": 824, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 118}
+{"episode_index": 825, "tasks": ["Pick up the wine bottle from dining set group"], "length": 134}
+{"episode_index": 826, "tasks": ["Place the tomato sauce on the coffee table"], "length": 72}
+{"episode_index": 827, "tasks": ["Pick up popcorn from coffee table"], "length": 77}
+{"episode_index": 828, "tasks": ["Place down the white bowl on the coffee table"], "length": 61}
+{"episode_index": 829, "tasks": ["Pick up the popcorn from dining set group"], "length": 98}
+{"episode_index": 830, "tasks": ["Pick up popcorn from coffee table"], "length": 77}
+{"episode_index": 831, "tasks": ["Place the wine bottle on the coffee table"], "length": 49}
+{"episode_index": 832, "tasks": ["Place down the white bowl on the coffee table"], "length": 61}
+{"episode_index": 833, "tasks": ["Place the chocolate pudding on the plate"], "length": 96}
+{"episode_index": 834, "tasks": ["Pour out the contents of wine bottle into white yellow mug"], "length": 142}
+{"episode_index": 835, "tasks": ["Pick up the white yellow mug from coffee table"], "length": 100}
+{"episode_index": 836, "tasks": ["Pour out the bbq sauce onto frypan"], "length": 95}
+{"episode_index": 837, "tasks": ["Place the plate on dining set group"], "length": 55}
+{"episode_index": 838, "tasks": ["Pour out the wine bottle onto the plate"], "length": 87}
+{"episode_index": 839, "tasks": ["Place the cookies on the plate"], "length": 63}
+{"episode_index": 840, "tasks": ["Pour out the tomato sauce onto frypan"], "length": 114}
+{"episode_index": 841, "tasks": ["Place the frypan onto the rack"], "length": 277}
+{"episode_index": 842, "tasks": ["Turn on flat stove in cook region"], "length": 113}
+{"episode_index": 843, "tasks": ["Place popcorn into white bowl"], "length": 61}
+{"episode_index": 844, "tasks": ["Place butter into akita black bowl"], "length": 67}
+{"episode_index": 845, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 85}
+{"episode_index": 846, "tasks": ["Place the tomato sauce on the coffee table"], "length": 72}
+{"episode_index": 847, "tasks": ["Pick up the white yellow mug from coffee table"], "length": 100}
+{"episode_index": 848, "tasks": ["Place the cookies on the plate"], "length": 63}
+{"episode_index": 849, "tasks": ["Pick the frypan from the coffee table"], "length": 197}
+{"episode_index": 850, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 85}
+{"episode_index": 851, "tasks": ["Place down butter into white storage box placed at left side"], "length": 100}
+{"episode_index": 852, "tasks": ["Pick up the butter from coffee table"], "length": 104}
+{"episode_index": 853, "tasks": ["Place the popcorn on the plate"], "length": 119}
+{"episode_index": 854, "tasks": ["Place the frypan onto the rack"], "length": 277}
+{"episode_index": 855, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 118}
+{"episode_index": 856, "tasks": ["Pick up butter from coffee table"], "length": 134}
+{"episode_index": 857, "tasks": ["Place down the chocolate pudding into akita black bowl"], "length": 41}
+{"episode_index": 858, "tasks": ["Pour out the wine bottle onto the plate"], "length": 87}
+{"episode_index": 859, "tasks": ["Pick up the chocolate pudding from the coffee table"], "length": 48}
+{"episode_index": 860, "tasks": ["Pick up butter from coffee table"], "length": 134}
+{"episode_index": 861, "tasks": ["Place cream cheese into white bowl"], "length": 48}
+{"episode_index": 862, "tasks": ["Place the cream cheese into the white storage box at top side"], "length": 113}
+{"episode_index": 863, "tasks": ["Open the short cabinet in middle region"], "length": 141}
+{"episode_index": 864, "tasks": ["Place down the cookies into basket in contain region"], "length": 39}
+{"episode_index": 865, "tasks": ["Pour out the wine from wine bottle into red coffee mug"], "length": 57}
+{"episode_index": 866, "tasks": ["Place down the cookies into the white bowl"], "length": 75}
+{"episode_index": 867, "tasks": ["Place the wine bottle on the coffee table"], "length": 49}
+{"episode_index": 868, "tasks": ["Place the white bowl into the microwave"], "length": 96}
+{"episode_index": 869, "tasks": ["Pick up the white bowl from the wooden cabinet at top side"], "length": 95}
+{"episode_index": 870, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 42}
+{"episode_index": 871, "tasks": ["Place down the cookies into the white bowl"], "length": 75}
+{"episode_index": 872, "tasks": ["Pick up the wine bottle from dining set group"], "length": 134}
+{"episode_index": 873, "tasks": ["Pour out the contents of wine bottle into white yellow mug"], "length": 142}
+{"episode_index": 874, "tasks": ["Pick up cream cheese from coffee table"], "length": 57}
+{"episode_index": 875, "tasks": ["Pour out the contents of wine bottle into white yellow mug"], "length": 142}
+{"episode_index": 876, "tasks": ["Place the chocolate pudding on the coffee table"], "length": 42}
+{"episode_index": 877, "tasks": ["Place chocolate pudding into akita black bowl"], "length": 31}
+{"episode_index": 878, "tasks": ["Place down the cookies into basket in contain region"], "length": 39}
+{"episode_index": 879, "tasks": ["Pick up the butter from coffee table"], "length": 104}
+{"episode_index": 880, "tasks": ["Place the cream cheese into the white storage box at top side"], "length": 113}
+{"episode_index": 881, "tasks": ["Place the cookies on the dining set group"], "length": 50}
+{"episode_index": 882, "tasks": ["Pick up popcorn from coffee table"], "length": 148}
+{"episode_index": 883, "tasks": ["Place popcorn into white bowl"], "length": 61}
+{"episode_index": 884, "tasks": ["Open the short cabinet in middle region"], "length": 141}
+{"episode_index": 885, "tasks": ["Pick up butter from coffee table"], "length": 134}
+{"episode_index": 886, "tasks": ["Pick up the wine bottle from coffee table"], "length": 148}
+{"episode_index": 887, "tasks": ["Pick up the bbq sauce from the coffee table"], "length": 61}
+{"episode_index": 888, "tasks": ["Pick up frypan from coffee table"], "length": 162}
+{"episode_index": 889, "tasks": ["Place down cream cheese into white storage box placed at bottom side"], "length": 120}
+{"episode_index": 890, "tasks": ["Place the frypan onto the rack"], "length": 277}
+{"episode_index": 891, "tasks": ["Pick up the wine bottle from coffee table"], "length": 148}
+{"episode_index": 892, "tasks": ["Place down cream cheese into white storage box placed at bottom side"], "length": 120}
+{"episode_index": 893, "tasks": ["Place down the white bowl on the coffee table"], "length": 61}
+{"episode_index": 894, "tasks": ["Place down cream cheese into white storage box placed at bottom side"], "length": 120}
+{"episode_index": 895, "tasks": ["Pour out the tomato sauce onto the plate"], "length": 46}
+{"episode_index": 896, "tasks": ["Open the short cabinet in middle region"], "length": 141}
+{"episode_index": 897, "tasks": ["Pick up the plate from coffee table"], "length": 58}
+{"episode_index": 898, "tasks": ["Pick up the plate from coffee table"], "length": 58}
+{"episode_index": 899, "tasks": ["Pick up the white yellow mug from coffee table"], "length": 100}
+{"episode_index": 900, "tasks": ["Place down the wine onto coffee table"], "length": 57}
+{"episode_index": 901, "tasks": ["Pick up the popcorn from dining set group"], "length": 98}
+{"episode_index": 902, "tasks": ["Place down the cream cheese into short cabinet middle region"], "length": 81}
+{"episode_index": 903, "tasks": ["Pick up the cookies from the coffee table"], "length": 53}
+{"episode_index": 904, "tasks": ["Pick up butter from coffee table"], "length": 64}
+{"episode_index": 905, "tasks": ["Place down the chocolate pudding into akita black bowl"], "length": 41}
+{"episode_index": 906, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 85}
+{"episode_index": 907, "tasks": ["Place butter into akita black bowl"], "length": 67}
+{"episode_index": 908, "tasks": ["Place down cream cheese into white storage box placed at bottom side"], "length": 120}
+{"episode_index": 909, "tasks": ["Place down the chocolate pudding into the white bowl"], "length": 91}
+{"episode_index": 910, "tasks": ["Place down the cookies into the white bowl"], "length": 75}
+{"episode_index": 911, "tasks": ["Pick up the tomato sauce from coffee table"], "length": 85}

@@ -1,0 +1,19 @@
+Task: Place the butter into the short cabinet and pour the tomato sauce into the plate.
+Step: Open the short cabinet in middle region
+[0, 786]
+Related Objects: short cabinet
+Step: Pick up the butter from coffee table
+[786, 1197]
+Related Objects: butter, coffee table
+Step: Place down the butter into the short cabinet in middle region
+[1197, 1393]
+Related Objects: butter, short cabinet
+Step: Pick up the tomato sauce from coffee table
+[1393, 1791]
+Related Objects: tomato sauce, coffee table
+Step: Pour out the tomato sauce onto the plate
+[1791, 1993]
+Related Objects: tomato sauce, plate
+Step: Place the tomato sauce on the coffee table
+[1993, 2203]
+Related Objects: tomato sauce，coffee table

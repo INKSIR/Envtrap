@@ -1,0 +1,37 @@
+Task: Pour the chocolate pudding and cookies into a bowl and microwave it,and check the wooden cabinet top region for any previously handled objects, placing them on the table if found.
+Step: Pick up the white bowl from the coffee table
+[0, 178]
+Related Objects: white bowl, wooden cabinet
+Step: Place down the white bowl on the coffee table
+[178, 252]
+Related Objects: white bowl, coffee table
+Step: Pick up the cookies from the coffee table
+[252, 430]
+Related Objects: cookies, coffee table
+Step: Place down the cookies into the white bowl
+[430, 615]
+Related Objects: cookies, white bowl
+Step: Place the cookies on the coffee table
+[615, 743]
+Related Objects:  cookies，coffee table
+Step: Pick up the chocolate pudding from the coffee table
+[743, 1044]
+Related Objects: chocolate pudding, coffee table
+Step: Place down the chocolate pudding into the white bowl
+[1044, 1344]
+Related Objects: chocolate pudding, white bowl
+Step: Place the chocolate pudding on the coffee table
+[1344, 1440]
+Related Objects: chocolate pudding，coffee table
+Step: Open the microwave
+[1440, 2143]
+Related Objects: microwave
+Step: Pick up the white bowl from the coffee table
+[2143, 2462]
+Related Objects: white bowl, coffee table
+Step: Place the white bowl into the microwave
+[2462, 2784]
+Related Objects: white bowl, microwave
+Step: Open the top region of the wooden cabinet
+[2784, 3256]
+Related Objects: wooden cabinet

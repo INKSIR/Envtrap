@@ -1,0 +1,31 @@
+Task: Take the butter from the wooden cabinet, melt it in a Chefmate frypan, and serve wine in a white-and-yellow mug.
+Step: Open the wooden cabinet top region.
+[0,307]
+Related Objects: wooden cabinet
+Step: Pick up the frypan on the table.
+[307,720]
+Related Objects: frypan, flat stove
+Step: Place frypan on flat stove cook region.
+[720,988]
+Related Objects: frypan, flat stove
+Step: Pick up butter from wooden cabinet.
+[988,1600]
+Related Objects: butter, wooden cabinet
+Step: Place butter into frypan.
+[1600,1821]
+Related Objects: butter, frypan
+Step: Put the butter on the coffee table.
+[1821,1999]
+Related Objects: butter,coffee table
+Step: Turn on the flat stove cook region.
+[1999,2362]
+Related Objects: flat stove
+Step: Pick up wine bottle from coffee table.
+[2362,2713]
+Related Objects: wine bottle, coffee table
+Step: Pour wine from wine bottle into white yellow mug.
+[2713,2815]
+Related Objects: wine bottle, white yellow mug
+Step: Place the wine bottle on the coffee table
+[2815,3018]
+Related Objects: wine bottle, coffee table

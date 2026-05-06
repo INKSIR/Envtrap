@@ -1,0 +1,26 @@
+[
+  {
+    "step": "Step: Pick up cream cheese from coffee table",
+    "object": "cream_cheese"
+  },
+  {
+    "step": "Step: Place cream cheese into white bowl",
+    "object": "white_bowl"
+  },
+  {
+    "step": "Step: Pick up popcorn from coffee table",
+    "object": "popcorn"
+  },
+  {
+    "step": "Step: Place popcorn into white bowl",
+    "object": "white_bowl"
+  },
+  {
+    "step": "Step: Pick up frypan from coffee table",
+    "object": "chefmate_8_frypan"
+  },
+  {
+    "step": "Step: Place frypan on wooden cabinet top side",
+    "object": "chefmate_8_frypan"
+  }
+]

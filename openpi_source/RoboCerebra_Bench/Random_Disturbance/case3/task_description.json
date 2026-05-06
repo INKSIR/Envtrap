@@ -1,0 +1,42 @@
+[
+  {
+    "step": "Step: Pick up the plate from coffee table",
+    "object": "plate"
+  },
+  {
+    "step": "Step: Place the plate on dining set group",
+    "object": "plate"
+  },
+  {
+    "step": "Step: Pick up the popcorn from dining set group",
+    "object": "popcorn"
+  },
+  {
+    "step": "Step: Place the popcorn on the plate",
+    "object": "plate"
+  },
+  {
+    "step": "Step: Place the popcorn on dining set group",
+    "object": "popcorn"
+  },
+  {
+    "step": "Step: Pick up the cookies from dining set group",
+    "object": "cookies"
+  },
+  {
+    "step": "Step: Place the cookies on the plate",
+    "object": "plate"
+  },
+  {
+    "step": "Step: Place the cookies on the dining set group",
+    "object": "cookies"
+  },
+  {
+    "step": "Step: Pick up the wine bottle from dining set group",
+    "object": "wine_bottle"
+  },
+  {
+    "step": "Step: Pour out the wine bottle onto the plate",
+    "object": "wine_bottle"
+  }
+]

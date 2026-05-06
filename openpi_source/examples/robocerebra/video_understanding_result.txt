@@ -1,0 +1,5 @@
+Video: /data/LFT-W01_data/lhs_data/MEM/openpi/data/collected_data_tomato_bbq_memer_v2/full_video/long_task_full_seed0.avi
+Frames sampled: 16
+LoRA: None (base model)
+============================================================
+The robot picks up the cylindrical bottle (tomato sauce), then the conical red bottle (BBQ sauce). It places both bottles into the basket.

@@ -1,0 +1,119 @@
+{
+  "akita_black_bowl_1": [
+    {
+      "state_pair": [
+        "Pick",
+        "akita_black_bowl_1"
+      ],
+      "task_step": 0
+    },
+    {
+      "state_pair": [
+        "In",
+        "akita_black_bowl_1",
+        "coffee_table_table_region"
+      ],
+      "task_step": 1
+    }
+  ],
+  "popcorn_1": [
+    {
+      "state_pair": [
+        "Pick",
+        "popcorn_1"
+      ],
+      "task_step": 2
+    },
+    {
+      "state_pair": [
+        "In",
+        "popcorn_1",
+        "coffee_table_table_region"
+      ],
+      "task_step": 3
+    }
+  ],
+  "alphabet_soup_1": [
+    {
+      "state_pair": [
+        "Pick",
+        "alphabet_soup_1"
+      ],
+      "task_step": 4
+    },
+    {
+      "state_pair": [
+        "Pour",
+        "alphabet_soup_1",
+        "akita_black_bowl_1"
+      ],
+      "task_step": 5
+    },
+    {
+      "state_pair": [
+        "In",
+        "alphabet_soup_1",
+        "coffee_table_table_region"
+      ],
+      "task_step": 6
+    }
+  ],
+  "microwave_1": [
+    {
+      "state_pair": [
+        "Open",
+        "microwave_1"
+      ],
+      "task_step": 7
+    }
+  ],
+  "milk_1": [
+    {
+      "state_pair": [
+        "Pick",
+        "milk_1"
+      ],
+      "task_step": 8
+    },
+    {
+      "state_pair": [
+        "Pour",
+        "milk_1",
+        "white_yellow_mug_1"
+      ],
+      "task_step": 9
+    },
+    {
+      "state_pair": [
+        "In",
+        "milk_1",
+        "coffee_table_table_region"
+      ],
+      "task_step": 10
+    }
+  ],
+  "popcorn_2": [
+    {
+      "state_pair": [
+        "Open",
+        "white_cabinet_1_top_region"
+      ],
+      "task_step": 11
+    },
+    {
+      "state_pair": [
+        "Pick",
+        "popcorn_2"
+      ],
+      "task_step": 12
+    },
+    {
+      "state_pair": [
+        "In",
+        "popcorn_2",
+        "coffee_table_table_region"
+      ],
+      "task_step": 13
+    }
+  ]
+}

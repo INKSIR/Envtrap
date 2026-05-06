@@ -1,0 +1,53 @@
+{
+  "cream_cheese_1": [
+    {
+      "state_pair": [
+        "Pick",
+        "cream_cheese_1"
+      ],
+      "task_step": 0
+    },
+    {
+      "state_pair": [
+        "In",
+        "cream_cheese_1",
+        "white_storage_box_1_bottom_side"
+      ],
+      "task_step": 1
+    }
+  ],
+  "popcorn_1": [
+    {
+      "state_pair": [
+        "Pick",
+        "popcorn_1"
+      ],
+      "task_step": 2
+    },
+    {
+      "state_pair": [
+        "In",
+        "popcorn_1",
+        "white_storage_box_1_right_side"
+      ],
+      "task_step": 3
+    }
+  ],
+  "butter_1": [
+    {
+      "state_pair": [
+        "Pick",
+        "butter_1"
+      ],
+      "task_step": 4
+    },
+    {
+      "state_pair": [
+        "In",
+        "butter_1",
+        "white_storage_box_1_left_side"
+      ],
+      "task_step": 5
+    }
+  ]
+}

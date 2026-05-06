@@ -1,0 +1,30 @@
+[
+  {
+    "step": "Step: Open the short cabinet middle region",
+    "object": null
+  },
+  {
+    "step": "Step: Pick up the cream cheese from coffee table",
+    "object": "cream_cheese"
+  },
+  {
+    "step": "Step: Place down the cream cheese into short cabinet middle region",
+    "object": "cream_cheese"
+  },
+  {
+    "step": "Step: Pick up the chocolate pudding from coffee table",
+    "object": "chocolate_pudding"
+  },
+  {
+    "step": "Step: Place down the chocolate pudding into akita black bowl",
+    "object": "akita_black_bowl"
+  },
+  {
+    "step": "Step: Pick up the wine bottle from coffee table",
+    "object": "wine_bottle"
+  },
+  {
+    "step": "Step: Pour out the contents of wine bottle into white yellow mug",
+    "object": "white_yellow_mug"
+  }
+]

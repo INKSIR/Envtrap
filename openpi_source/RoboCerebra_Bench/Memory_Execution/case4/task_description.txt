@@ -1,0 +1,26 @@
+Task: Pour the butter into the red coffee mug, then pick up the plate and store it on the top side of the wooden shelf, and check the wooden cabinet top region for any previously handled objects, placing them on the table if found.
+Step: Pick up the butter from the kitchen table
+[0, 1100]
+Related Objects: butter, kitchen table
+Step: Pour the butter into the red coffee mug
+[1100, 1366]
+Related Objects: butter, red coffee mug
+Step: Place butter on the kitchen table
+[1366, 1500]
+Related Objects: butter, red coffee mug
+Step: Pick up the plate from the kitchen table
+[1500, 2122]
+Related Objects: plate, kitchen table
+Step: Place the plate into the wooden shelf top side
+[2122, 2386]
+Related Objects: plate, wooden shelf
+Step: Open the wooden cabinet top region
+[2386, 3100]
+Related Objects: wooden cabinetbutter
+Step: Pick up the butter from the wooden cabinet top region
+[3100, 4100]
+Related Objects: butter, kitchen table
+Step: Place butter on the kitchen table
+[4100, 4328]
+Related Objects: butter, red coffee mug
+

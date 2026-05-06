@@ -1,0 +1,40 @@
+Task: Take the white bowl from the wooden cabinet, pour in the chocolate pudding and cookies, and put it on top of the wooden cabinet.
+Step: Open the wooden cabinet top region.
+[0, 480]
+Related Objects: wooden cabinet
+Step: Close the wooden cabinet top region.
+[380, 553]
+Related Objects: wooden cabinet
+Step: Open the wooden cabinet middle region.
+[553, 849]
+Related Objects: wooden cabinet
+Step: Pick up the white bowl from the wooden cabinet
+[849, 1600]
+Related Objects: white bowl, wooden cabinet
+Step: Place down the white bowl on the coffee table
+[1600, 1756]
+Related Objects: white bowl, coffee table
+Step: Pick up the cookies from the coffee table
+[1756, 2164]
+Related Objects: cookies, coffee table
+Step: Place down the cookies into the white bowl
+[2164,2460]
+Related Objects: cookies, white bowl
+Step: Place the cookies on the coffee table
+[2460, 2600]
+Related Objects:  cookies，coffee table
+Step: Pick up the chocolate pudding from the coffee table
+[2600, 2945]
+Related Objects: chocolate pudding, coffee table
+Step: Place down the chocolate pudding into the white bowl
+[2945, 3200]
+Related Objects: chocolate pudding, white bowl
+Step: Place the chocolate pudding on the coffee table
+[3200, 3424]
+Related Objects: chocolate pudding，coffee table
+Step: Pick up the white bowl from the coffee table
+[3424, 3900]
+Related Objects: white bowl, coffee table
+Step: Place the white bowl into the wooden cabinet at top side
+[3900, 4142]
+Related Objects: white bowl, microwave

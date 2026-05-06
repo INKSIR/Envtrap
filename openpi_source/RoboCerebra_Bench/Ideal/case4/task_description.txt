@@ -1,0 +1,19 @@
+Task: Clean up the desk by putting the two boxes in the bowl and place the frying pan onto the cabinet.
+Step: Pick up cream cheese from coffee table
+[0, 157]
+Related Objects: cream cheese, coffee table
+Step: Place cream cheese into white bowl
+[157, 303]
+Related Objects: cream cheese, white bowl
+Step: Pick up popcorn from coffee table
+[303, 477]
+Related Objects: popcorn, coffee table
+Step: Place popcorn into white bowl
+[477, 638]
+Related Objects: popcorn, white bowl
+Step: Pick up frypan from coffee table
+[638, 853]
+Related Objects: frypan, coffee table
+Step: Place frypan on wooden cabinet top side
+[853, 1086]
+Related Objects: frypan, wooden cabinet

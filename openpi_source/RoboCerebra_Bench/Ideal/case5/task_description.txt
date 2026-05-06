@@ -1,0 +1,19 @@
+Task: Prepare a snack tray with chocolate pudding and wine in the plate.
+Step: Pick up the chocolate pudding from wooden cabinet top side
+[0, 633]
+Related Objects: chocolate pudding, wooden cabinet
+Step: Place the chocolate pudding on the plate
+[633, 946]
+Related Objects: chocolate pudding, plate
+Step: Place the chocolate pudding on the coffee table
+[946, 1091]
+Related Objects: chocolate pudding,coffee table
+Step: Pick up the wine bottle from coffee table
+[1091, 1888]
+Related Objects: wine bottle, coffee table
+Step: Pour out wine from the wine bottle onto the plate
+[1888, 2116]
+Related Objects: wine bottle, plate
+Step: Place the wine bottle on the coffee table
+[2116, 2284]
+Related Objects: wine bottle,coffee table

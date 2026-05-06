@@ -1,0 +1,13 @@
+Task: Place the cream cheese into the white storage box and place the frypan onto the rack
+Step: Pick up the cream cheese from the coffee table.
+[0, 256]
+Related Objects: cream cheese，coffee table
+Step: Place the cream cheese into the white storage box at top side
+[257, 880]
+Related Objects: cream cheese, white storage box
+Step: Pick the frypan from the coffee table
+[880, 1417]
+Related Objects: frypan, coffee table
+Step: Place the frypan onto the rack
+[1417, 2780]
+Related Objects: frypan, rack

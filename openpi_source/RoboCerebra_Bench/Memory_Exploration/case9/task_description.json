@@ -1,0 +1,54 @@
+[
+  {
+    "step": "Step: Open the wooden cabinet top region.",
+    "object": null
+  },
+  {
+    "step": "Step: Close the wooden cabinet top region.",
+    "object": null
+  },
+  {
+    "step": "Step: Open the wooden cabinet middle region.",
+    "object": null
+  },
+  {
+    "step": "Step: Pick up the white bowl from the wooden cabinet",
+    "object": "white_bowl"
+  },
+  {
+    "step": "Step: Place down the white bowl on the coffee table",
+    "object": "white_bowl"
+  },
+  {
+    "step": "Step: Pick up the cookies from the coffee table",
+    "object": "cookies"
+  },
+  {
+    "step": "Step: Place down the cookies into the white bowl",
+    "object": "white_bowl"
+  },
+  {
+    "step": "Step: Place the cookies on the coffee table",
+    "object": "cookies"
+  },
+  {
+    "step": "Step: Pick up the chocolate pudding from the coffee table",
+    "object": "chocolate_pudding"
+  },
+  {
+    "step": "Step: Place down the chocolate pudding into the white bowl",
+    "object": "white_bowl"
+  },
+  {
+    "step": "Step: Place the cookies on the coffee table",
+    "object": "cookies"
+  },
+  {
+    "step": "Step: Pick up the white bowl from the coffee table",
+    "object": "white_bowl"
+  },
+  {
+    "step": "Step: Place the white bowl into the wooden cabinet at top side",
+    "object": "white_bowl"
+  }
+]

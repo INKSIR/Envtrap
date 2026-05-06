@@ -1,0 +1,31 @@
+Task: Place the plates neatly between the knife and fork, and pour all the snacks and drinks into the plates.
+Step: Pick up the plate from coffee table
+[0, 261]
+Related Objects: plate, dining set group
+Step: Place the plate on dining set group
+[261, 417]
+Related Objects: plate, dining set group
+Step: Pick up the popcorn from dining set group
+[417, 662]
+Related Objects: popcorn, dining set group
+Step: Place the popcorn on the plate
+[662, 956]
+Related Objects: popcorn, plate
+Step: Place the popcorn on dining set group
+[956, 1083]
+Related Objects:  popcorn，dining set group
+Step: Pick up the cookies from dining set group
+[1083, 1315]
+Related Objects: cookies, dining set group
+Step: Place the cookies on the plate
+[1315, 1470]
+Related Objects: cookies, plate
+Step: Place the cookies on the dining set group
+[1470, 1620]
+Related Objects: cookies，dining set group
+Step: Pick up the wine bottle from dining set group
+[1620, 2050]
+Related Objects: wine bottle, dining set group
+Step: Pour out the wine bottle onto the plate
+[2050, 2273]
+Related Objects: wine bottle, plate
